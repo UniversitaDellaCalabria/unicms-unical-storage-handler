@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-24 16:53+0200\n"
+"POT-Creation-Date: 2026-12-28 14:45+0100\n"
 "PO-Revision-Date: 2026-02-12 12:57+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -18,1504 +18,1435 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: admin_views.py:40
+#: unicms_unical_storage_handler/admin_views.py:40
 msgid "No courses to import"
 msgstr "Nessun corso da importare"
 
-#: admin_views.py:134 templates/admin/admin_changelist_custom.html:9
+#: unicms_unical_storage_handler/admin_views.py:134
+#: unicms_unical_storage_handler/templates/admin/admin_changelist_custom.html:9
 msgid "Create course websites starting from the training offer"
 msgstr "Crea i siti dei corsi partendo dall'offerta formativa"
 
-#: admin_views.py:139
+#: unicms_unical_storage_handler/admin_views.py:139
 msgid "Create course websites"
 msgstr "Crea i siti dei corsi"
 
-#: forms.py:25
+#: unicms_unical_storage_handler/forms.py:25
 msgid "First name"
 msgstr "Nome"
 
-#: forms.py:26
+#: unicms_unical_storage_handler/forms.py:26
 msgid "Last name"
 msgstr "Cognome"
 
-#: forms.py:27
+#: unicms_unical_storage_handler/forms.py:27
 msgid "E-mail"
 msgstr ""
 
-#: forms.py:28
+#: unicms_unical_storage_handler/forms.py:28
 msgid "Telephone"
 msgstr "Telefono"
 
-#: forms.py:29 forms.py:88
+#: unicms_unical_storage_handler/forms.py:29
+#: unicms_unical_storage_handler/forms.py:88
 msgid "Message"
 msgstr "Messaggio"
 
-#: forms.py:30
+#: unicms_unical_storage_handler/forms.py:30
 msgid "Preso atto dell'informativa di cui all' art. 13 del GDPR EU 2016/679"
 msgstr ""
 
-#: forms.py:44
+#: unicms_unical_storage_handler/forms.py:44
 msgid "Name"
 msgstr ""
 
-#: forms.py:55 templates/blocks/unical_storage_addressbook.html:39
+#: unicms_unical_storage_handler/forms.py:55
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:39
 msgid "Surname"
 msgstr "Cognome"
 
-#: forms.py:66
+#: unicms_unical_storage_handler/forms.py:66
 msgid "Email"
 msgstr ""
 
-#: forms.py:77
+#: unicms_unical_storage_handler/forms.py:77
 msgid "Phone"
 msgstr ""
 
-#: forms.py:100
+#: unicms_unical_storage_handler/forms.py:100
 msgid ""
 "I have taken note of the information referred to in art. 13 of the GDPR EU "
 "2016/679"
 msgstr ""
 "Ho preso atto dell'informativa di cui all' art. 13 del GDPR EU 2016/679"
 
-#: forms.py:109
+#: unicms_unical_storage_handler/forms.py:109
 msgid "Verification code"
 msgstr "Codice di verifica"
 
-#: handlers.py:1178
+#: unicms_unical_storage_handler/handlers.py:1179
 msgid "Your message has been successfully sent"
 msgstr "Il tuo messaggio è stato inviato correttamente"
 
-#: handlers.py:1187
+#: unicms_unical_storage_handler/handlers.py:1188
 msgid "Your message was not sent due to a technical problem. Try later"
 msgstr ""
 "Il tuo messaggio non è stato inviato a causa di un problema tecnico. Riprova "
 "più tardi"
 
-#: settings.py:193
-#: templates/blocks/unical_storage_cds_website_menu_secondary.html:19
-#: templates/blocks/unical_storage_cds_website_menu_secondary.html:24
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:27
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:27
-#: templates/blocks/unical_storage_teacherinfo.html:264
+#: unicms_unical_storage_handler/settings.py:193
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_menu_secondary.html:19
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_menu_secondary.html:24
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:27
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:27
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:264
 msgid "Teachings"
 msgstr "Insegnamenti"
 
-#: settings.py:194
+#: unicms_unical_storage_handler/settings.py:194
 msgid "Persons"
 msgstr "Persone"
 
-#: settings.py:195
-#: templates/blocks/collapse/unical_storage_collapse_research_line_applied_list.html:7
-#: templates/storage_applied_research_line_list.html:11
-#: templates/storage_applied_research_line_list.html:20
+#: unicms_unical_storage_handler/settings.py:195
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_research_line_applied_list.html:7
+#: unicms_unical_storage_handler/templates/storage_applied_research_line_list.html:11
+#: unicms_unical_storage_handler/templates/storage_applied_research_line_list.html:20
 msgid "Applied research lines"
 msgstr "Linee di ricerca applicata"
 
-#: settings.py:196
-#: templates/blocks/collapse/unical_storage_collapse_research_line_base_list.html:7
-#: templates/storage_base_research_line_list.html:11
-#: templates/storage_base_research_line_list.html:20
+#: unicms_unical_storage_handler/settings.py:196
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_research_line_base_list.html:7
+#: unicms_unical_storage_handler/templates/storage_base_research_line_list.html:11
+#: unicms_unical_storage_handler/templates/storage_base_research_line_list.html:20
 msgid "Base research lines"
 msgstr "Linee di ricerca di base"
 
-#: settings.py:197 templates/storage_base.html:54
+#: unicms_unical_storage_handler/settings.py:197
+#: unicms_unical_storage_handler/templates/storage_base.html:54
 msgid "Degree courses"
 msgstr "Corsi di laurea"
 
-#: settings.py:198 templates/storage_base.html:72
-#: templates/storage_high_formation_masters_list.html:12
-#: templates/storage_high_formation_masters_list.html:25
+#: unicms_unical_storage_handler/settings.py:198
+#: unicms_unical_storage_handler/templates/storage_base.html:72
+#: unicms_unical_storage_handler/templates/storage_high_formation_masters_list.html:12
+#: unicms_unical_storage_handler/templates/storage_high_formation_masters_list.html:25
 msgid "Masters and Advanced training courses"
 msgstr "Master e Corsi alta formazione"
 
-#: settings.py:199
-#: templates/blocks/collapse/unical_storage_collapse_laboratory_list.html:7
-#: templates/storage_base.html:146 templates/storage_laboratory_list.html:11
-#: templates/storage_laboratory_list.html:20
+#: unicms_unical_storage_handler/settings.py:199
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_laboratory_list.html:7
+#: unicms_unical_storage_handler/templates/storage_base.html:146
+#: unicms_unical_storage_handler/templates/storage_laboratory_list.html:11
+#: unicms_unical_storage_handler/templates/storage_laboratory_list.html:20
 msgid "Laboratories"
 msgstr "Laboratori"
 
-#: settings.py:200 templates/storage_base.html:182
-#: templates/storage_patents_list.html:11
-#: templates/storage_patents_list.html:20
+#: unicms_unical_storage_handler/settings.py:200
+#: unicms_unical_storage_handler/templates/storage_base.html:182
+#: unicms_unical_storage_handler/templates/storage_patents_list.html:11
+#: unicms_unical_storage_handler/templates/storage_patents_list.html:20
 msgid "Patents"
 msgstr "Brevetti"
 
-#: settings.py:201 templates/storage_base.html:90
-#: templates/storage_phd_activities_list.html:11
-#: templates/storage_phd_activities_list.html:21
+#: unicms_unical_storage_handler/settings.py:201
+#: unicms_unical_storage_handler/templates/storage_base.html:90
+#: unicms_unical_storage_handler/templates/storage_phd_activities_list.html:11
+#: unicms_unical_storage_handler/templates/storage_phd_activities_list.html:21
 msgid "PhD Activities"
 msgstr "Attività dei Dottorati"
 
-#: settings.py:202 templates/storage_base.html:218
-#: templates/storage_projects_list.html:11
-#: templates/storage_projects_list.html:20
+#: unicms_unical_storage_handler/settings.py:202
+#: unicms_unical_storage_handler/templates/storage_base.html:218
+#: unicms_unical_storage_handler/templates/storage_projects_list.html:11
+#: unicms_unical_storage_handler/templates/storage_projects_list.html:20
 msgid "Projects"
 msgstr "Progetti"
 
-#: settings.py:203
-#: templates/blocks/collapse/unical_storage_collapse_publications_list.html:7
-#: templates/storage_base.html:164 templates/storage_publications_list.html:11
-#: templates/storage_publications_list.html:20
+#: unicms_unical_storage_handler/settings.py:203
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_publications_list.html:7
+#: unicms_unical_storage_handler/templates/storage_base.html:164
+#: unicms_unical_storage_handler/templates/storage_publications_list.html:11
+#: unicms_unical_storage_handler/templates/storage_publications_list.html:20
 msgid "Publications"
 msgstr "Pubblicazioni"
 
-#: settings.py:204
-#: templates/blocks/collapse/unical_storage_collapse_research_group_list.html:7
-#: templates/storage_base.html:236
-#: templates/storage_research_group_list.html:11
-#: templates/storage_research_group_list.html:20
+#: unicms_unical_storage_handler/settings.py:204
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_research_group_list.html:7
+#: unicms_unical_storage_handler/templates/storage_base.html:236
+#: unicms_unical_storage_handler/templates/storage_research_group_list.html:11
+#: unicms_unical_storage_handler/templates/storage_research_group_list.html:20
 msgid "Research groups"
 msgstr "Gruppi di ricerca"
 
-#: settings.py:205
-#: templates/blocks/collapse/unical_storage_collapse_research_line_list.html:7
-#: templates/storage_base.html:254 templates/storage_research_line_list.html:11
-#: templates/storage_research_line_list.html:20
+#: unicms_unical_storage_handler/settings.py:205
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_research_line_list.html:7
+#: unicms_unical_storage_handler/templates/storage_base.html:254
+#: unicms_unical_storage_handler/templates/storage_research_line_list.html:11
+#: unicms_unical_storage_handler/templates/storage_research_line_list.html:20
 msgid "Research lines"
 msgstr "Linee di ricerca"
 
-#: settings.py:206 templates/storage_base.html:12
-#: templates/storage_base.html:26
+#: unicms_unical_storage_handler/settings.py:206
+#: unicms_unical_storage_handler/templates/storage_base.html:12
+#: unicms_unical_storage_handler/templates/storage_base.html:26
 msgid "Open data"
 msgstr ""
 
-#: settings.py:207 templates/storage_base.html:200
-#: templates/storage_spinoff_list.html:11
-#: templates/storage_spinoff_list.html:20
+#: unicms_unical_storage_handler/settings.py:207
+#: unicms_unical_storage_handler/templates/storage_base.html:200
+#: unicms_unical_storage_handler/templates/storage_spinoff_list.html:11
+#: unicms_unical_storage_handler/templates/storage_spinoff_list.html:20
 msgid "Companies"
 msgstr "Imprese"
 
-#: settings.py:208
+#: unicms_unical_storage_handler/settings.py:208
 msgid "Structures"
 msgstr "Strutture"
 
-#: settings.py:209 templates/storage_base.html:126
-#: templates/storage_cds_websites_studiare.html:532
-#: templates/storage_teachers_list.html:11
-#: templates/storage_teachers_list.html:20
+#: unicms_unical_storage_handler/settings.py:209
+#: unicms_unical_storage_handler/templates/storage_base.html:126
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:544
+#: unicms_unical_storage_handler/templates/storage_teachers_list.html:11
+#: unicms_unical_storage_handler/templates/storage_teachers_list.html:20
 msgid "Teachers"
 msgstr "Docenti"
 
-#: settings.py:210 templates/storage_teacher_news_list.html:11
-#: templates/storage_teacher_news_list.html:19
+#: unicms_unical_storage_handler/settings.py:210
+#: unicms_unical_storage_handler/templates/storage_teacher_news_list.html:11
+#: unicms_unical_storage_handler/templates/storage_teacher_news_list.html:19
 msgid "News"
 msgstr ""
 
-#: settings.py:211 templates/storage_activities_list.html:11
-#: templates/storage_activities_list.html:20 templates/storage_base.html:273
+#: unicms_unical_storage_handler/settings.py:211
+#: unicms_unical_storage_handler/templates/storage_activities_list.html:11
+#: unicms_unical_storage_handler/templates/storage_activities_list.html:20
+#: unicms_unical_storage_handler/templates/storage_base.html:273
 msgid "Activities"
 msgstr "Insegnamenti"
 
-#: settings.py:219 templates/blocks/unical_storage_phd_activities_info.html:114
-#: templates/blocks/unical_storage_phd_activities_list.html:319
-#: templates/blocks/unical_storage_spinoff_list.html:71
-#: templates/blocks/unical_storage_spinoff_list.html:95
+#: unicms_unical_storage_handler/settings.py:219
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_info.html:114
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:319
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:71
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:95
 msgid "No"
 msgstr "No"
 
-#: settings.py:220
+#: unicms_unical_storage_handler/settings.py:220
 msgid "Joint title"
 msgstr "Titolo congiunto"
 
-#: settings.py:221
+#: unicms_unical_storage_handler/settings.py:221
 msgid "Double title"
 msgstr "Doppio titolo"
 
-#: settings.py:549
+#: unicms_unical_storage_handler/settings.py:619
 msgid "The Course"
 msgstr "Il Corso"
 
-#: settings.py:550
+#: unicms_unical_storage_handler/settings.py:620
 msgid "Enroll"
 msgstr "Iscriversi"
 
-#: settings.py:551
+#: unicms_unical_storage_handler/settings.py:621
 msgid "Opportunities"
 msgstr "Opportunità"
 
-#: settings.py:552
-#: templates/blocks/collapse/unical_storage_collapse_structure_list.html:7
-#: templates/blocks/unical_storage_high_formation_master_info.html:559
+#: unicms_unical_storage_handler/settings.py:622
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_structure_list.html:7
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:559
 msgid "Organization"
 msgstr "Organizzazione"
 
-#: settings.py:553
+#: unicms_unical_storage_handler/settings.py:623
 msgid "Brochure"
 msgstr ""
 
-#: settings.py:554
-#: templates/includes/unical_storage_cds_website_right_links.html:31
-#: templates/includes/unical_storage_cds_website_right_links.html:36
-#: templates/includes/unical_storage_cds_website_right_links.html:41
+#: unicms_unical_storage_handler/settings.py:624
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_right_links.html:31
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_right_links.html:36
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_right_links.html:41
 msgid "Student opinions survey"
 msgstr "Rilevazione opinioni degli studenti"
 
-#: settings.py:555 templates/storage_cds_websites_corso.html:238
-#: templates/storage_cds_websites_corso.html:383
+#: unicms_unical_storage_handler/settings.py:625
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:238
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:383
 msgid "Study"
 msgstr "Studiare"
 
-#: settings.py:556
-#: templates/blocks/unical_storage_cds_website_menu_secondary.html:47
-#: templates/blocks/unical_storage_cds_website_menu_secondary.html:52
-#: templates/storage_cds_websites_studiare.html:304
+#: unicms_unical_storage_handler/settings.py:626
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_menu_secondary.html:47
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_menu_secondary.html:52
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:316
 msgid "Exam calendar"
 msgstr "Calendario esami"
 
-#: settings.py:557
-#: templates/blocks/unical_storage_cds_website_menu_secondary.html:33
-#: templates/blocks/unical_storage_cds_website_menu_secondary.html:38
-#: templates/storage_cds_websites_studiare.html:283
+#: unicms_unical_storage_handler/settings.py:627
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_menu_secondary.html:33
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_menu_secondary.html:38
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:295
 msgid "Class schedule"
 msgstr "Orario delle lezioni"
 
-#: templates/bases/unical_storage_list.html:52
+#: unicms_unical_storage_handler/templates/bases/unical_storage_list.html:52
 msgid "results"
 msgstr "risultati"
 
-#: templates/bases/unical_storage_list.html:54
+#: unicms_unical_storage_handler/templates/bases/unical_storage_list.html:54
 msgid "pages"
 msgstr "pagine"
 
-#: templates/bases/unical_storage_list.html:62
-#: templates/bases/unical_storage_list.html:67
+#: unicms_unical_storage_handler/templates/bases/unical_storage_list.html:62
+#: unicms_unical_storage_handler/templates/bases/unical_storage_list.html:67
 msgid "page"
 msgstr "pagina"
 
-#: templates/bases/unical_storage_list.html:62
+#: unicms_unical_storage_handler/templates/bases/unical_storage_list.html:62
 msgid "previous"
 msgstr "precedente"
 
-#: templates/bases/unical_storage_list.html:67
+#: unicms_unical_storage_handler/templates/bases/unical_storage_list.html:67
 msgid "next"
 msgstr "prossimo"
 
-#: templates/blocks/collapse/includes/unical_storage_collapse_bottom.html:5
-#: templates/blocks/unical_storage_addressbook.html:327
-#: templates/blocks/unical_storage_addressbook_v2.html:183
-#: templates/blocks/unical_storage_cdslist.html:300
-#: templates/blocks/unical_storage_cdslist_areas.html:319
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:213
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:132
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:132
-#: templates/blocks/unical_storage_cdslist_regulations.html:267
-#: templates/blocks/unical_storage_cdsstudyplans.html:104
-#: templates/blocks/unical_storage_cdsstudyplans_v2.html:102
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:191
-#: templates/blocks/unical_storage_departments_list.html:69
-#: templates/blocks/unical_storage_high_formation_masters_list.html:258
-#: templates/blocks/unical_storage_laboratory_list.html:263
-#: templates/blocks/unical_storage_patents_list.html:137
-#: templates/blocks/unical_storage_pe_events_list.html:123
-#: templates/blocks/unical_storage_phd_activities_list.html:356
-#: templates/blocks/unical_storage_phd_list.html:191
-#: templates/blocks/unical_storage_projects_list.html:248
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:173
-#: templates/blocks/unical_storage_publications_list.html:165
-#: templates/blocks/unical_storage_research_group_list.html:182
-#: templates/blocks/unical_storage_research_line_list.html:228
-#: templates/blocks/unical_storage_spinoff_list.html:175
-#: templates/blocks/unical_storage_structure_list.html:120
-#: templates/blocks/unical_storage_studyactivity_list.html:360
-#: templates/blocks/unical_storage_studyplanactivities.html:37
-#: templates/blocks/unical_storage_teacher_materials.html:108
-#: templates/blocks/unical_storage_teacher_news_list.html:114
-#: templates/blocks/unical_storage_teacherresearchgroups.html:41
-#: templates/blocks/unical_storage_teacherresearchlines.html:39
-#: templates/blocks/unical_storage_teacherslist.html:167
-#: templates/blocks/unical_storage_teacherstudyactivities.html:140
-#: templates/storage_cds_websites_corso.html:254
-#: templates/storage_cds_websites_corso.html:280
-#: templates/storage_cds_websites_corso.html:399
-#: templates/storage_cds_websites_corso.html:425
-#: templates/storage_cds_websites_studiare_calendari.html:260
-#: templates/storage_cds_websites_studiare_orari.html:362
+#: unicms_unical_storage_handler/templates/blocks/collapse/includes/unical_storage_collapse_bottom.html:5
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:327
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:183
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:300
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:319
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:213
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:132
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:132
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:267
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans.html:107
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v2.html:102
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:274
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_departments_list.html:69
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:258
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:263
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_patents_list.html:137
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:123
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:356
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:191
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:248
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:173
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_publications_list.html:165
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_group_list.html:182
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:228
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:175
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_structure_list.html:120
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:370
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyplanactivities.html:37
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacher_materials.html:108
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacher_news_list.html:114
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherresearchgroups.html:41
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherresearchlines.html:39
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherslist.html:167
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherstudyactivities.html:146
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:254
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:280
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:399
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:425
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:260
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:362
 msgid "No items here"
 msgstr "Nessun risultato"
 
-#: templates/blocks/collapse/unical_storage_collapse_addressbook.html:7
+#: unicms_unical_storage_handler/templates/blocks/collapse/unical_storage_collapse_addressbook.html:7
 msgid "Personnel"
 msgstr "Personale"
 
-#: templates/blocks/includes/teachers/unical_storage_teacher_contacts.html:13
+#: unicms_unical_storage_handler/templates/blocks/includes/teachers/unical_storage_teacher_contacts.html:13
 msgid "Contacts"
 msgstr "Contatti"
 
-#: templates/blocks/unical_storage_addressbook.html:64
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:64
 msgid "Phone number"
 msgstr "Numero di telefono"
 
-#: templates/blocks/unical_storage_addressbook.html:99
-#: templates/blocks/unical_storage_addressbook_v2.html:45
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:99
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:45
 msgid "Structure type"
 msgstr "Tipo struttura"
 
-#: templates/blocks/unical_storage_addressbook.html:103
-#: templates/blocks/unical_storage_addressbook.html:107
-#: templates/blocks/unical_storage_addressbook.html:134
-#: templates/blocks/unical_storage_addressbook.html:138
-#: templates/blocks/unical_storage_addressbook.html:163
-#: templates/blocks/unical_storage_addressbook.html:167
-#: templates/blocks/unical_storage_addressbook_v2.html:49
-#: templates/blocks/unical_storage_addressbook_v2.html:53
-#: templates/blocks/unical_storage_addressbook_v2.html:80
-#: templates/blocks/unical_storage_addressbook_v2.html:84
-#: templates/blocks/unical_storage_addressbook_v2.html:109
-#: templates/blocks/unical_storage_addressbook_v2.html:113
-#: templates/blocks/unical_storage_cdslist.html:88
-#: templates/blocks/unical_storage_cdslist.html:92
-#: templates/blocks/unical_storage_cdslist.html:117
-#: templates/blocks/unical_storage_cdslist.html:122
-#: templates/blocks/unical_storage_cdslist.html:143
-#: templates/blocks/unical_storage_cdslist.html:147
-#: templates/blocks/unical_storage_cdslist.html:176
-#: templates/blocks/unical_storage_cdslist.html:180
-#: templates/blocks/unical_storage_cdslist.html:200
-#: templates/blocks/unical_storage_cdslist.html:204
-#: templates/blocks/unical_storage_cdslist_areas.html:39
-#: templates/blocks/unical_storage_cdslist_areas.html:44
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:35
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:40
-#: templates/blocks/unical_storage_cdslist_regulations.html:88
-#: templates/blocks/unical_storage_cdslist_regulations.html:92
-#: templates/blocks/unical_storage_cdslist_regulations.html:117
-#: templates/blocks/unical_storage_cdslist_regulations.html:122
-#: templates/blocks/unical_storage_cdslist_regulations.html:143
-#: templates/blocks/unical_storage_cdslist_regulations.html:147
-#: templates/blocks/unical_storage_cdslist_regulations.html:176
-#: templates/blocks/unical_storage_cdslist_regulations.html:180
-#: templates/blocks/unical_storage_cdslist_regulations.html:200
-#: templates/blocks/unical_storage_cdslist_regulations.html:204
-#: templates/blocks/unical_storage_high_formation_masters_list.html:79
-#: templates/blocks/unical_storage_high_formation_masters_list.html:83
-#: templates/blocks/unical_storage_high_formation_masters_list.html:108
-#: templates/blocks/unical_storage_high_formation_masters_list.html:112
-#: templates/blocks/unical_storage_high_formation_masters_list.html:141
-#: templates/blocks/unical_storage_high_formation_masters_list.html:145
-#: templates/blocks/unical_storage_high_formation_masters_list.html:170
-#: templates/blocks/unical_storage_high_formation_masters_list.html:174
-#: templates/blocks/unical_storage_laboratory_list.html:47
-#: templates/blocks/unical_storage_laboratory_list.html:51
-#: templates/blocks/unical_storage_laboratory_list.html:73
-#: templates/blocks/unical_storage_laboratory_list.html:77
-#: templates/blocks/unical_storage_laboratory_list.html:102
-#: templates/blocks/unical_storage_laboratory_list.html:128
-#: templates/blocks/unical_storage_laboratory_list.html:154
-#: templates/blocks/unical_storage_patents_list.html:45
-#: templates/blocks/unical_storage_patents_list.html:49
-#: templates/blocks/unical_storage_pe_events_list.html:31
-#: templates/blocks/unical_storage_pe_events_list.html:32
-#: templates/blocks/unical_storage_pe_events_list.html:46
-#: templates/blocks/unical_storage_pe_events_list.html:47
-#: templates/blocks/unical_storage_pentaho_isodid.html:36
-#: templates/blocks/unical_storage_pentaho_isodid.html:40
-#: templates/blocks/unical_storage_phd_activities_list.html:98
-#: templates/blocks/unical_storage_phd_activities_list.html:102
-#: templates/blocks/unical_storage_phd_activities_list.html:127
-#: templates/blocks/unical_storage_phd_activities_list.html:131
-#: templates/blocks/unical_storage_phd_activities_list.html:156
-#: templates/blocks/unical_storage_phd_activities_list.html:160
-#: templates/blocks/unical_storage_phd_activities_list.html:184
-#: templates/blocks/unical_storage_phd_activities_list.html:188
-#: templates/blocks/unical_storage_phd_activities_list.html:212
-#: templates/blocks/unical_storage_phd_activities_list.html:216
-#: templates/blocks/unical_storage_projects_list.html:63
-#: templates/blocks/unical_storage_projects_list.html:67
-#: templates/blocks/unical_storage_projects_list.html:89
-#: templates/blocks/unical_storage_projects_list.html:93
-#: templates/blocks/unical_storage_projects_list.html:122
-#: templates/blocks/unical_storage_projects_list.html:126
-#: templates/blocks/unical_storage_projects_list.html:150
-#: templates/blocks/unical_storage_projects_list.html:154
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:47
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:51
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:75
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:79
-#: templates/blocks/unical_storage_publications_list.html:93
-#: templates/blocks/unical_storage_publications_list.html:97
-#: templates/blocks/unical_storage_research_group_list.html:48
-#: templates/blocks/unical_storage_research_group_list.html:52
-#: templates/blocks/unical_storage_research_group_list.html:79
-#: templates/blocks/unical_storage_research_line_list.html:47
-#: templates/blocks/unical_storage_research_line_list.html:51
-#: templates/blocks/unical_storage_research_line_list.html:73
-#: templates/blocks/unical_storage_research_line_list.html:100
-#: templates/blocks/unical_storage_research_line_list.html:133
-#: templates/blocks/unical_storage_spinoff_list.html:38
-#: templates/blocks/unical_storage_spinoff_list.html:42
-#: templates/blocks/unical_storage_spinoff_list.html:60
-#: templates/blocks/unical_storage_spinoff_list.html:64
-#: templates/blocks/unical_storage_spinoff_list.html:84
-#: templates/blocks/unical_storage_spinoff_list.html:88
-#: templates/blocks/unical_storage_structure_list.html:44
-#: templates/blocks/unical_storage_structure_list.html:48
-#: templates/blocks/unical_storage_studyactivity_list.html:46
-#: templates/blocks/unical_storage_studyactivity_list.html:51
-#: templates/blocks/unical_storage_studyactivity_list.html:75
-#: templates/blocks/unical_storage_studyactivity_list.html:79
-#: templates/blocks/unical_storage_studyactivity_list.html:98
-#: templates/blocks/unical_storage_studyactivity_list.html:102
-#: templates/blocks/unical_storage_studyactivity_list.html:120
-#: templates/blocks/unical_storage_studyactivity_list.html:124
-#: templates/blocks/unical_storage_teacherslist.html:67
-#: templates/blocks/unical_storage_teacherslist.html:94
-#: templates/storage_cds_websites_corso.html:292
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:103
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:107
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:134
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:138
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:163
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:167
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:49
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:53
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:80
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:84
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:109
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:113
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:88
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:92
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:117
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:122
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:143
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:147
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:176
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:180
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:200
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:204
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:39
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:44
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:35
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:40
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:88
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:92
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:117
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:122
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:143
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:147
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:176
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:180
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:200
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:204
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:79
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:83
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:108
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:112
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:141
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:145
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:170
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:174
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:47
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:51
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:73
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:77
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:102
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:128
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:154
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_patents_list.html:45
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_patents_list.html:49
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:31
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:32
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:46
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:47
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pentaho_isodid.html:36
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pentaho_isodid.html:40
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:98
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:102
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:127
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:131
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:156
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:160
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:184
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:188
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:212
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:216
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:63
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:67
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:89
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:93
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:122
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:126
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:150
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:154
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:47
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:51
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:75
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:79
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_publications_list.html:93
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_publications_list.html:97
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_group_list.html:48
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_group_list.html:52
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_group_list.html:79
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:47
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:51
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:73
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:100
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:133
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:38
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:42
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:60
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:64
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:84
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:88
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_structure_list.html:44
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_structure_list.html:48
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:46
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:51
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:75
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:79
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:98
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:102
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:120
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:124
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherslist.html:67
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherslist.html:94
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:292
 msgid "Choose an option"
 msgstr "Scegli un'opzione"
 
-#: templates/blocks/unical_storage_addressbook.html:130
-#: templates/blocks/unical_storage_addressbook_v2.html:76
-#: templates/blocks/unical_storage_pe_events_list.html:43
-#: templates/blocks/unical_storage_phd_activities_list.html:123
-#: templates/blocks/unical_storage_projects_list.html:146
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:71
-#: templates/storage_pe_event.html:67
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:130
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:76
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:43
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:123
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:146
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:71
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:67
 msgid "Structure"
 msgstr "Struttura"
 
-#: templates/blocks/unical_storage_addressbook.html:159
-#: templates/blocks/unical_storage_addressbook_v2.html:105
-#: templates/blocks/unical_storage_teacherslist.html:86
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:159
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_v2.html:105
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherslist.html:86
 msgid "Role"
 msgstr "Ruolo"
 
-#: templates/blocks/unical_storage_addressbook.html:175
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:175
 msgid "Emeritus Professors"
 msgstr "Professori Emeriti"
 
-#: templates/blocks/unical_storage_addressbook.html:178
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook.html:178
 msgid "Honorary Professors"
 msgstr "Professori Onorari"
 
-#: templates/blocks/unical_storage_addressbook_info.html:123
-#: templates/blocks/unical_storage_addressbook_info.html:127
-#: templates/blocks/unical_storage_laboratory_info.html:116
-#: templates/blocks/unical_storage_publications_info.html:93
-#: templates/blocks/unical_storage_studyactivityinfo.html:67
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_info.html:123
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_addressbook_info.html:127
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:116
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_publications_info.html:93
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivityinfo.html:68
 msgid "Link"
 msgstr ""
 
-#: templates/blocks/unical_storage_cds_main_info.html:54
-#: templates/blocks/unical_storage_cdsinfo.html:255
-#: templates/storage_cds_websites_prospect.html:108
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:54
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:255
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:108
 msgid "Third Party Content"
 msgstr "Contenuto di terze parti"
 
-#: templates/blocks/unical_storage_cds_main_info.html:57
-#: templates/blocks/unical_storage_cdsinfo.html:258
-#: templates/storage_cds_websites_prospect.html:111
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:57
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:258
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:111
 msgid "To view content from the external source"
 msgstr ""
 
-#: templates/blocks/unical_storage_cds_main_info.html:58
-#: templates/blocks/unical_storage_cdsinfo.html:259
-#: templates/storage_cds_websites_prospect.html:112
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:58
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:259
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:112
 msgid "link"
 msgstr ""
 
-#: templates/blocks/unical_storage_cds_main_info.html:58
-#: templates/blocks/unical_storage_cdsinfo.html:259
-#: templates/storage_cds_websites_prospect.html:112
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:58
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:259
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:112
 msgid "explicit consent is required"
 msgstr "è richiesto il consenso esplicito"
 
-#: templates/blocks/unical_storage_cds_main_info.html:61
-#: templates/blocks/unical_storage_cdsinfo.html:262
-#: templates/storage_cds_websites_prospect.html:115
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:61
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:262
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:115
 msgid "Accept cookies from"
 msgstr "Accetta cookie da"
 
-#: templates/blocks/unical_storage_cds_main_info.html:61
-#: templates/blocks/unical_storage_cdsinfo.html:262
-#: templates/storage_cds_websites_prospect.html:115
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:61
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:262
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:115
 msgid "to access the resource"
 msgstr "per accedere alla risorsa"
 
-#: templates/blocks/unical_storage_cds_main_info.html:64
-#: templates/blocks/unical_storage_cdsinfo.html:265
-#: templates/storage_cds_websites_prospect.html:118
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:64
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:265
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:118
 msgid "You can manage your preferences"
 msgstr "Puoi gestire le tue preferenze"
 
-#: templates/blocks/unical_storage_cds_main_info.html:65
-#: templates/blocks/unical_storage_cdsinfo.html:266
-#: templates/storage_cds_websites_prospect.html:119
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:65
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:266
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:119
 msgid "here"
 msgstr "qui"
 
-#: templates/blocks/unical_storage_cds_main_info.html:66
-#: templates/blocks/unical_storage_cdsinfo.html:267
-#: templates/storage_cds_websites_prospect.html:120
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:66
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:267
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:120
 msgid "or in the"
 msgstr "o nella"
 
-#: templates/blocks/unical_storage_cds_main_info.html:72
-#: templates/blocks/unical_storage_cdsinfo.html:273
-#: templates/storage_cds_websites_prospect.html:126
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:72
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:273
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:126
 msgid "Remember my choice"
 msgstr "Ricorda la mia scelta"
 
-#: templates/blocks/unical_storage_cds_main_info.html:76
-#: templates/blocks/unical_storage_cdsinfo.html:277
-#: templates/storage_cds_websites_prospect.html:130
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:76
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:277
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:130
 msgid "Allow"
 msgstr "Consenti"
 
-#: templates/blocks/unical_storage_cds_main_info.html:93
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:93
 msgid "Duration"
 msgstr "Durata"
 
-#: templates/blocks/unical_storage_cds_main_info.html:96
-#: templates/blocks/unical_storage_cds_website_info_icons.html:44
-#: templates/blocks/unical_storage_cdsinfo.html:110
-#: templates/blocks/unical_storage_cdslist.html:277
-#: templates/storage_cds_websites_prospect.html:365
-#: templates/storage_cds_websites_prospect.html:393
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:96
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_info_icons.html:44
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:110
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:277
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:365
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:393
 msgid "years"
 msgstr "anni"
 
-#: templates/blocks/unical_storage_cds_main_info.html:101
-#: templates/blocks/unical_storage_cds_website_info_icons.html:66
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:101
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_info_icons.html:66
 msgid "Language"
 msgstr "Lingua"
 
-#: templates/blocks/unical_storage_cds_main_info.html:111
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:111
 msgid "Erogation mode"
 msgstr "Modalità di erogazione"
 
-#: templates/blocks/unical_storage_cds_main_info.html:119
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:119
 msgid "Class"
 msgstr "Classe"
 
-#: templates/blocks/unical_storage_cds_main_info.html:127
-#: templates/blocks/unical_storage_cdslist.html:172
-#: templates/blocks/unical_storage_cdslist_regulations.html:172
-#: templates/blocks/unical_storage_high_formation_masters_list.html:137
-#: templates/blocks/unical_storage_laboratory_list.html:69
-#: templates/blocks/unical_storage_research_group_list.html:44
-#: templates/blocks/unical_storage_research_line_list.html:43
-#: templates/blocks/unical_storage_studyactivity_list.html:71
-#: templates/blocks/unical_storage_teacherslist.html:59
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:127
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:172
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:172
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:137
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:69
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_group_list.html:44
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:43
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:71
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherslist.html:59
 msgid "Department"
 msgstr "Dipartimento"
 
-#: templates/blocks/unical_storage_cds_main_info.html:135
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_main_info.html:135
 msgid "Coordinator"
 msgstr "Coordinatore"
 
-#: templates/blocks/unical_storage_cds_website_carousel_hero.html:27
-msgid "Previous"
-msgstr "Precedente"
-
-#: templates/blocks/unical_storage_cds_website_carousel_hero.html:35
-msgid "Next"
-msgstr ""
-
-#: templates/blocks/unical_storage_cds_website_carousel_hero.html:54
-#: templates/blocks/unical_storage_cds_website_carousel_hero.html:80
-#: templates/blocks/unical_storage_cds_website_carousel_hero.html:87
-#: templates/blocks/unical_storage_cds_website_right_icons.html:12
-#: templates/blocks/unical_storage_cds_website_right_icons.html:20
-#: templates/includes/unical_storage_cds_website_right_static.html:15
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_carousel_hero.html:59
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_carousel_hero.html:89
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_carousel_hero.html:96
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_right_icons.html:12
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_right_icons.html:20
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_right_static.html:15
 msgid "Course in short"
 msgstr "Il corso in sintesi"
 
-#: templates/blocks/unical_storage_cds_website_carousel_hero.html:61
-#: templates/storage_cds_websites_prospect.html:29
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_carousel_hero.html:66
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:29
 msgid "Course in summary"
 msgstr "Il corso in sintesi"
 
-#: templates/blocks/unical_storage_cds_website_info_icons.html:18
-#: templates/blocks/unical_storage_cdsinfo.html:123
-#: templates/blocks/unical_storage_structure_list.html:103
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_carousel_hero.html:205
+msgid "Next"
+msgstr ""
+
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_carousel_hero.html:206
+msgid "Previous"
+msgstr "Precedente"
+
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_info_icons.html:18
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:123
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_structure_list.html:103
 msgid "Website"
 msgstr "Sito web"
 
-#: templates/blocks/unical_storage_cds_website_info_icons.html:58
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_info_icons.html:58
 msgid "University credits"
 msgstr "Crediti formativi"
 
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:31
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:31
 msgid "Teaching periods"
 msgstr "Periodi didattici"
 
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:59
-#: templates/blocks/unical_storage_cdsstudyplans.html:60
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:39
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:127
-#: templates/storage_cds_websites_studiare_calendari.html:140
-#: templates/storage_cds_websites_studiare_orari.html:114
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:59
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans.html:60
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:39
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:168
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:140
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:114
 msgid "year"
 msgstr "anno"
 
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:74
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:136
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:55
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:142
-#: templates/blocks/unical_storage_studyactivity_list.html:169
-#: templates/blocks/unical_storage_studyactivity_list.html:288
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:38
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:219
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:333
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:487
-#: templates/storage_cds_websites_studiare_calendari.html:146
-#: templates/storage_cds_websites_studiare_calendari.html:162
-#: templates/storage_cds_websites_studiare_calendari.html:213
-#: templates/storage_cds_websites_studiare_orari.html:122
-#: templates/storage_cds_websites_studiare_orari.html:138
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:74
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:170
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:54
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:183
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:169
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:288
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:73
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:148
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:146
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:162
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:213
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:122
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:138
 msgid "Teaching"
 msgstr "Insegnamento"
 
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:75
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:137
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:56
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:143
-#: templates/blocks/unical_storage_studyactivity_list.html:116
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:40
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:220
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:334
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:488
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:75
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:171
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:55
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:184
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:116
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:75
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:150
 msgid "Period"
 msgstr "Periodo"
 
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:76
-#: templates/blocks/unical_storage_cds_website_study_activities_by_year.html:138
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:57
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:144
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:41
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:112
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:117
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:158
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:163
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:207
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:212
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:221
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:321
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:326
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:335
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:443
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:448
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:489
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:76
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cds_website_study_activities_by_year.html:172
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:56
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:185
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:52
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:57
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:76
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:151
 msgid "ETCS"
 msgstr "CFU"
 
-#: templates/blocks/unical_storage_cdsinfo.html:79
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:79
 msgid "Interclass degree"
 msgstr "Corso di laurea interclasse"
 
-#: templates/blocks/unical_storage_cdsinfo.html:298
-#: templates/blocks/unical_storage_cdsinfo.html:303
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:298
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:303
 msgid "Download brochure"
 msgstr "Scarica la brochure"
 
-#: templates/blocks/unical_storage_cdsinfo.html:436
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:436
 msgid "Faculty"
 msgstr "Docenti"
 
-#: templates/blocks/unical_storage_cdsinfo.html:447
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:447
 msgid "Academic Courses"
 msgstr "Docenze Anno"
 
-#: templates/blocks/unical_storage_cdsinfo.html:603
-#: templates/storage_cds_websites_corso.html:259
-#: templates/storage_cds_websites_corso.html:404
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:603
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:259
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:404
 msgid "Documents"
 msgstr "Documenti"
 
-#: templates/blocks/unical_storage_cdsinfo.html:612
-#: templates/includes/unical_storage_cds_website_right_links.html:13
-#: templates/includes/unical_storage_cds_website_right_links.html:21
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:612
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_right_links.html:13
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_right_links.html:21
 msgid "Degree course brochure"
 msgstr "Brochure del corso"
 
-#: templates/blocks/unical_storage_cdsinfo.html:638
-#: templates/storage_high_formation_master_info.html:35
-#: templates/storage_high_formation_masters_list.html:35
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsinfo.html:638
+#: unicms_unical_storage_handler/templates/storage_high_formation_master_info.html:35
+#: unicms_unical_storage_handler/templates/storage_high_formation_masters_list.html:35
 msgid "Digital services"
 msgstr "Servizi digitali"
 
-#: templates/blocks/unical_storage_cdslist.html:81
-#: templates/blocks/unical_storage_cdslist_regulations.html:81
-#: templates/blocks/unical_storage_high_formation_masters_list.html:166
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:81
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:81
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:166
 msgid "Course type"
 msgstr "Tipologia corso"
 
-#: templates/blocks/unical_storage_cdslist.html:113
-#: templates/blocks/unical_storage_cdslist_areas.html:35
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:31
-#: templates/blocks/unical_storage_cdslist_regulations.html:113
-#: templates/blocks/unical_storage_pentaho_isodid.html:32
-#: templates/storage_cds_websites_studiare_calendari.html:110
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:113
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:35
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:31
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:113
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pentaho_isodid.html:32
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:110
 msgid "Year of registration"
 msgstr "Anno di immatricolazione"
 
-#: templates/blocks/unical_storage_cdslist.html:139
-#: templates/blocks/unical_storage_cdslist_regulations.html:139
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:139
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:139
 msgid "Course of study language"
 msgstr "Lingua del corso di studio"
 
-#: templates/blocks/unical_storage_cdslist.html:196
-#: templates/blocks/unical_storage_cdslist_regulations.html:196
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:196
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:196
 msgid "Joint degree"
 msgstr "Titolo congiunto"
 
-#: templates/blocks/unical_storage_cdslist.html:270
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist.html:270
 msgid "A.Y."
 msgstr "A.A."
 
-#: templates/blocks/unical_storage_cdslist_areas.html:48
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:48
 msgid "Select a year prior to"
 msgstr "Seleziona un anno precedente al"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:195
-#: templates/blocks/unical_storage_cdslist_areas.html:249
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:57
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:133
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:74
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:74
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:195
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:249
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:57
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:133
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:74
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:74
 msgid "Course Area"
 msgstr "Area"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:220
-#: templates/blocks/unical_storage_cdslist_areas.html:282
-#: templates/blocks/unical_storage_cdslist_areas.html:309
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:103
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:176
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:203
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:98
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:122
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:98
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:122
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:220
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:282
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:309
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:103
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:176
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:203
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:98
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:122
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:98
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:122
 msgid "Italian"
 msgstr "Italiano"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:222
-#: templates/blocks/unical_storage_cdslist_areas.html:284
-#: templates/blocks/unical_storage_cdslist_areas.html:306
-#: templates/blocks/unical_storage_cdslist_areas.html:310
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:105
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:178
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:200
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:204
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:100
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:119
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:123
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:100
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:119
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:123
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:222
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:284
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:306
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:310
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:105
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:178
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:200
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:204
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:100
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:119
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:123
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:100
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:119
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:123
 msgid "English"
 msgstr "Inglese"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:301
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:195
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:114
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:114
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:301
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:195
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:114
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:114
 msgid "Bachelor's degree"
 msgstr "Laurea Triennale"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:302
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:196
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:115
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:115
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:302
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:196
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:115
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:115
 msgid "Master's degree (2 years)"
 msgstr "Laurea Magistrale (2 anni)"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:303
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:197
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:116
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:116
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:303
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:197
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:116
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:116
 msgid "Single-cycle master's degree (5 years)"
 msgstr "Laurea Magistrale a ciclo unico (5 anni)"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:304
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:198
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:117
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:117
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:304
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:198
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:117
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:117
 msgid "Single-cycle master's degree (6 years)"
 msgstr "Laurea Magistrale a ciclo unico (6 anni)"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:307
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:201
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:120
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:120
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:307
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:201
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:120
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:120
 msgid "Course delivered in English"
 msgstr "Corso erogato in lingua inglese"
 
-#: templates/blocks/unical_storage_cdslist_areas.html:311
-#: templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:205
-#: templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:124
-#: templates/blocks/unical_storage_cdslist_areas_teaching_system.html:124
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas.html:311
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_prospect_page_tabs.html:205
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_didactic_regulation.html:124
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_teaching_system.html:124
 msgid "Course with curriculum delivered in English"
 msgstr "Corso con curriculum erogato in lingua inglese"
 
-#: templates/blocks/unical_storage_cdslist_areas_cds_website.html:34
-#: templates/blocks/unical_storage_cdslist_areas_cds_website.html:38
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_website.html:34
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_areas_cds_website.html:38
 msgid "Phasing out"
 msgstr "Ad esaurimento"
 
-#: templates/blocks/unical_storage_cdslist_regulations.html:239
-#: templates/blocks/unical_storage_studyactivity_list.html:229
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:239
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:229
 msgid "Degree course"
 msgstr "Corso di laurea"
 
-#: templates/blocks/unical_storage_cdslist_regulations.html:240
-#: templates/blocks/unical_storage_research_line_list.html:69
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdslist_regulations.html:240
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:69
 msgid "Type"
 msgstr "Tipologia"
 
-#: templates/blocks/unical_storage_cdsstudyplans_v2.html:59
-#: templates/blocks/unical_storage_pe_events_list.html:28
-#: templates/blocks/unical_storage_phd_list.html:38
-#: templates/blocks/unical_storage_projects_list.html:39
-#: templates/blocks/unical_storage_publications_list.html:38
-#: templates/blocks/unical_storage_teacherstudyactivities.html:29
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:27
-#: templates/storage_cds_websites_isodid.html:63
-#: templates/storage_cds_websites_studiare.html:542
-#: templates/storage_cds_websites_studiare.html:566
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v2.html:59
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:28
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:38
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:39
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_publications_list.html:38
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherstudyactivities.html:29
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:32
+#: unicms_unical_storage_handler/templates/storage_cds_websites_isodid.html:63
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:554
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:578
 msgid "Year"
 msgstr "Anno"
 
-#: templates/blocks/unical_storage_cdsstudyplans_v3.html:97
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_cdsstudyplans_v3.html:138
 msgid "Study paths"
 msgstr "Percorsi di studio"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:160
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:160
 msgid "Title Issued"
 msgstr "Titolo rilasciato"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:187
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:187
 msgid "Course Objectives"
 msgstr "Obiettivi del corso"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:215
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:215
 msgid "Admission Requirements"
 msgstr "Requisiti di ammissione"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:234
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:234
 msgid "Training Project"
 msgstr "Progetto Formativo"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:247
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:247
 msgid "Work Function"
 msgstr "Funzione lavorativa"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:275
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:275
 msgid "Formation Objectives Summer School"
 msgstr "Obiettivi Formativi Summer School"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:303
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:303
 msgid "Skills"
 msgstr "Competenze"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:331
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:331
 msgid "Job Opportunities"
 msgstr "Opportunità di lavoro"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:348
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:348
 msgid "Teaching Activities"
 msgstr "Attività Didattiche"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:361
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:361
 msgid "Teaching Plan"
 msgstr "Piano didattico"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:409
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:409
 msgid "Teaching Assignments"
 msgstr "Incarichi didattici"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:468
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:468
 msgid "Project Work"
 msgstr "Project Work"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:496
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:496
 msgid "Stage"
 msgstr "Stage/Tirocinio"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:511
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:511
 msgid "Not Expected"
 msgstr "Inatteso"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:543
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:543
 msgid "Final Test"
 msgstr "Prova Finale"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:591
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:591
 msgid "Scientific Council"
 msgstr "Consiglio Scientifico"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:600
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:600
 msgid "Internal Teachers"
 msgstr "Docenti Interni"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:612
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:612
 msgid "External Teachers"
 msgstr "Docenti Esterni"
 
-#: templates/blocks/unical_storage_high_formation_master_info.html:649
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_master_info.html:649
 msgid "High Formation Master Partners"
 msgstr "Partner"
 
-#: templates/blocks/unical_storage_high_formation_masters_list.html:75
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:75
 msgid "Master language"
 msgstr "Lingua"
 
-#: templates/blocks/unical_storage_high_formation_masters_list.html:104
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:104
 msgid "Erogation Modes"
 msgstr "Modalità di erogazione"
 
-#: templates/blocks/unical_storage_high_formation_masters_list.html:219
-#: templates/blocks/unical_storage_studyactivity_list.html:42
-#: templates/storage_cds_websites_corso.html:149
-#: templates/storage_cds_websites_isodid.html:59
-#: templates/storage_cds_websites_studiare.html:295
-#: templates/storage_cds_websites_studiare.html:316
-#: templates/storage_cds_websites_studiare_calendari.html:126
-#: templates/storage_cds_websites_studiare_orari.html:100
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_high_formation_masters_list.html:219
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:42
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:149
+#: unicms_unical_storage_handler/templates/storage_cds_websites_isodid.html:59
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:307
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:328
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:126
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:100
 msgid "Academic Year"
 msgstr "Anno accademico"
 
-#: templates/blocks/unical_storage_laboratory_info.html:55
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:55
 msgid "European Research Council Classification"
 msgstr "Classificazione European Research Council"
 
-#: templates/blocks/unical_storage_laboratory_info.html:145
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:145
 msgid "Laboratory Extra Departments"
 msgstr "Altri Dipartimenti Coinvolti"
 
-#: templates/blocks/unical_storage_laboratory_info.html:174
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:174
 msgid "Scope"
 msgstr "Finalità"
 
-#: templates/blocks/unical_storage_laboratory_info.html:185
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:185
 msgid "Services Scope"
 msgstr "Finalità dei servizi"
 
-#: templates/blocks/unical_storage_laboratory_info.html:191
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:191
 msgid "Research Scope"
 msgstr "Finalità di ricerca"
 
-#: templates/blocks/unical_storage_laboratory_info.html:197
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:197
 msgid "Teaching Scope"
 msgstr "Finalità Didattiche"
 
-#: templates/blocks/unical_storage_laboratory_info.html:216
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:216
 msgid "Offered Services"
 msgstr "Servizi offerti"
 
-#: templates/blocks/unical_storage_laboratory_info.html:245
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:245
 msgid "Laboratory Equipment"
 msgstr "Strumentazione"
 
-#: templates/blocks/unical_storage_laboratory_info.html:268
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:268
 msgid "Research Personnel"
 msgstr "Personale di ricerca"
 
-#: templates/blocks/unical_storage_laboratory_info.html:300
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_info.html:300
 msgid "Tech Personnel"
 msgstr "Personale tecnico"
 
-#: templates/blocks/unical_storage_laboratory_list.html:43
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:43
 msgid "Area"
 msgstr "Ambito"
 
-#: templates/blocks/unical_storage_laboratory_list.html:97
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:97
 msgid "Infastructure"
 msgstr "Infrastruttura"
 
-#: templates/blocks/unical_storage_laboratory_list.html:104
-#: templates/blocks/unical_storage_laboratory_list.html:130
-#: templates/blocks/unical_storage_laboratory_list.html:157
-#: templates/blocks/unical_storage_research_group_list.html:82
-#: templates/blocks/unical_storage_research_line_list.html:103
-#: templates/blocks/unical_storage_research_line_list.html:136
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:104
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:130
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:157
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_group_list.html:82
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:103
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:136
 msgid "Clear all"
 msgstr "Deseleziona tutto"
 
-#: templates/blocks/unical_storage_laboratory_list.html:123
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:123
 msgid "Scopes"
 msgstr "Finalità"
 
-#: templates/blocks/unical_storage_laboratory_list.html:149
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:149
 msgid "ERC 1"
 msgstr ""
 
-#: templates/blocks/unical_storage_laboratory_list.html:219
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_laboratory_list.html:219
 msgid "Manager"
 msgstr "Responsabile"
 
-#: templates/blocks/unical_storage_patents_list.html:41
-#: templates/blocks/unical_storage_projects_list.html:59
-#: templates/blocks/unical_storage_projects_list.html:223
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:148
-#: templates/blocks/unical_storage_spinoff_list.html:34
-#: templates/blocks/unical_storage_spinoff_list.html:155
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_patents_list.html:41
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:59
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:223
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:148
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:34
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:155
 msgid "Tech Area"
 msgstr "Area tecnologica"
 
-#: templates/blocks/unical_storage_pe_events_list.html:91
-#: templates/blocks/unical_storage_phd_list.html:49
-#: templates/storage_pe_event.html:44
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:91
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:49
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:44
 msgid "From"
 msgstr "Da"
 
-#: templates/blocks/unical_storage_pe_events_list.html:99
-#: templates/blocks/unical_storage_phd_list.html:60
-#: templates/storage_pe_event.html:52
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_pe_events_list.html:99
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:60
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:52
 msgid "To"
 msgstr "A"
 
-#: templates/blocks/unical_storage_phd_activities_info.html:113
-#: templates/blocks/unical_storage_phd_activities_list.html:318
-#: templates/blocks/unical_storage_spinoff_list.html:67
-#: templates/blocks/unical_storage_spinoff_list.html:91
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_info.html:113
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:318
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:67
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:91
 msgid "Yes"
 msgstr "Si"
 
-#: templates/blocks/unical_storage_phd_activities_info.html:164
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_info.html:164
 msgid "Main Teachers"
 msgstr "Docenti Principali"
 
-#: templates/blocks/unical_storage_phd_activities_info.html:200
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_info.html:200
 msgid "Other Teachers"
 msgstr "Altri Docenti"
 
-#: templates/blocks/unical_storage_phd_activities_info.html:238
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_info.html:238
 msgid "Notes"
 msgstr "Note"
 
-#: templates/blocks/unical_storage_phd_activities_info.html:265
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_info.html:265
 msgid "Final Test Mode"
 msgstr "Modalità test finale"
 
-#: templates/blocks/unical_storage_phd_activities_list.html:59
-#: templates/blocks/unical_storage_studyactivity_list.html:198
-#: templates/storage_cds_websites_studiare_calendari.html:239
-#: templates/storage_cds_websites_studiare_orari.html:157
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:59
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:198
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:239
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:157
 msgid "Teacher"
 msgstr "Docente"
 
-#: templates/blocks/unical_storage_phd_activities_list.html:94
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:94
 msgid "Referent PhD"
 msgstr "Dottorato di riferimento"
 
-#: templates/blocks/unical_storage_phd_activities_list.html:152
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:152
 msgid "Typology"
 msgstr "Tipologia"
 
-#: templates/blocks/unical_storage_phd_activities_list.html:180
-#: templates/blocks/unical_storage_studyactivity_list.html:259
-#: templates/blocks/unical_storage_studyactivity_list.html:289
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:39
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:180
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:259
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:289
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:74
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:149
 msgid "SSD"
 msgstr ""
 
-#: templates/blocks/unical_storage_phd_activities_list.html:208
-#: templates/blocks/unical_storage_phd_list.html:128
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_activities_list.html:208
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:128
 msgid "Cycle"
 msgstr "Ciclo"
 
-#: templates/blocks/unical_storage_phd_list.html:25
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:25
 msgid "Filters"
 msgstr "Filtro"
 
-#: templates/blocks/unical_storage_phd_list.html:77
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:77
 msgid "Course of study ID"
 msgstr "ID corso di studio"
 
-#: templates/blocks/unical_storage_phd_list.html:89
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:89
 msgid "Course of study code"
 msgstr "Codice corso di studio"
 
-#: templates/blocks/unical_storage_phd_list.html:100
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:100
 msgid "Department ID"
 msgstr "ID dipartimento"
 
-#: templates/blocks/unical_storage_phd_list.html:117
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:117
 msgid "Study plan code"
 msgstr "Codice piano di studio"
 
-#: templates/blocks/unical_storage_phd_list.html:149
-#: templates/blocks/unical_storage_teacherstudyactivities.html:44
-#: templates/includes/unical_storage_search_button.html:7
-#: templates/storage_cds_websites_studiare_orari.html:165
-#: templates/storage_cds_websites_studiare_orari.html:182
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_phd_list.html:149
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherstudyactivities.html:44
+#: unicms_unical_storage_handler/templates/includes/unical_storage_search_button.html:7
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:165
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:182
 msgid "Search"
 msgstr "Cerca"
 
-#: templates/blocks/unical_storage_projects_list.html:85
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:85
 msgid "Territorial Scope"
 msgstr "Ambito territoriale"
 
-#: templates/blocks/unical_storage_projects_list.html:118
-#: templates/blocks/unical_storage_projects_list_programtype_filtered.html:43
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list.html:118
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_projects_list_programtype_filtered.html:43
 msgid "Program Type"
 msgstr "Programma"
 
-#: templates/blocks/unical_storage_publications_list.html:63
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_publications_list.html:63
 msgid "Only in print"
 msgstr "Solo in stampa"
 
-#: templates/blocks/unical_storage_publications_list.html:89
-#: templates/blocks/unical_storage_structure_list.html:40
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_publications_list.html:89
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_structure_list.html:40
 msgid "Types"
 msgstr "Tipologie"
 
-#: templates/blocks/unical_storage_research_group_list.html:74
-#: templates/blocks/unical_storage_research_line_list.html:204
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_group_list.html:74
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:204
 msgid "Ref. ERC"
 msgstr "Rif. ERC"
 
-#: templates/blocks/unical_storage_research_line_list.html:77
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:77
 msgid "All"
 msgstr "Tutti"
 
-#: templates/blocks/unical_storage_research_line_list.html:78
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:78
 msgid "Applied"
 msgstr "Applicata"
 
-#: templates/blocks/unical_storage_research_line_list.html:79
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:79
 msgid "Base"
 msgstr "Di base"
 
-#: templates/blocks/unical_storage_research_line_list.html:95
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:95
 msgid "Base research (Ref. ERC)"
 msgstr "Ricerca di base (Rif. ERC)"
 
-#: templates/blocks/unical_storage_research_line_list.html:128
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:128
 msgid "Applied research (Ref. ASTER)"
 msgstr "Ricerca applicata (Rif. ASTER)"
 
-#: templates/blocks/unical_storage_research_line_list.html:210
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_research_line_list.html:210
 msgid "Ref. ASTER"
 msgstr "Rif. ASTER"
 
-#: templates/blocks/unical_storage_spinoff_info.html:49
-#: templates/blocks/unical_storage_spinoff_list.html:56
-#: templates/blocks/unical_storage_spinoff_list.html:137
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_info.html:49
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:56
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:137
 msgid "Spin-off"
 msgstr ""
 
-#: templates/blocks/unical_storage_spinoff_info.html:55
-#: templates/blocks/unical_storage_spinoff_list.html:80
-#: templates/blocks/unical_storage_spinoff_list.html:143
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_info.html:55
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:80
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_spinoff_list.html:143
 msgid "Startup"
 msgstr ""
 
-#: templates/blocks/unical_storage_studyactivity_list.html:94
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:94
 msgid "Course year"
 msgstr "Anno di corso"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:125
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:125
 msgid "Annuity"
 msgstr "Annualità"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:126
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:126
 msgid "First period"
 msgstr "Primo periodo"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:127
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:127
 msgid "Second period"
 msgstr "Secondo periodo"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:128
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:128
 msgid "Third period"
 msgstr "Terzo periodo"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:129
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:129
 msgid "Fourth period"
 msgstr "Quarto periodo"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:130
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:130
 msgid "First semester"
 msgstr "Primo semestre"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:131
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:131
 msgid "Second semester"
 msgstr "Secondo semestre"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:132
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:132
 msgid "First quarter"
 msgstr "Primo trimestre"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:133
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:133
 msgid "Second quarter"
 msgstr "Secondo trimestre"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:134
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:134
 msgid "Third quarter"
 msgstr "Terzo trimestre"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:135
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:135
 msgid "Fourth quarter"
 msgstr "Quarto trimestre"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:136
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:136
 msgid "Semester"
 msgstr "Semestre"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:287
-#: templates/storage_cds_websites_isodid.html:75
-#: templates/storage_cds_websites_isodid.html:79
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:287
+#: unicms_unical_storage_handler/templates/storage_cds_websites_isodid.html:75
+#: unicms_unical_storage_handler/templates/storage_cds_websites_isodid.html:79
 msgid "Code"
 msgstr "Codice"
 
-#: templates/blocks/unical_storage_studyactivity_list.html:290
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivity_list.html:290
 msgid "Main Activity"
 msgstr "Attività Principale"
 
-#: templates/blocks/unical_storage_studyactivityinfo.html:53
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_studyactivityinfo.html:54
 msgid "Print"
 msgstr "Stampa"
 
-#: templates/blocks/unical_storage_teacher_materials.html:60
-#: templates/blocks/unical_storage_teacher_news_list.html:66
-#: templates/storage_cds_websites_prospect.html:996
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacher_materials.html:60
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacher_news_list.html:66
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:1018
 msgid "Close"
 msgstr "Chiudi"
 
-#: templates/blocks/unical_storage_teacherinfo.html:82
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:82
 msgid "Profile"
 msgstr "Profilo"
 
-#: templates/blocks/unical_storage_teacherinfo.html:88
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:88
 msgid "Notice board"
 msgstr "Bacheca avvisi"
 
-#: templates/blocks/unical_storage_teacherinfo.html:100
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:100
 msgid "Teaching activity"
 msgstr "Didattica"
 
-#: templates/blocks/unical_storage_teacherinfo.html:106
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:106
 msgid "Research"
 msgstr "Ricerca"
 
-#: templates/blocks/unical_storage_teacherinfo.html:170
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:170
 msgid "CV (it)"
 msgstr "CV caricato (it)"
 
-#: templates/blocks/unical_storage_teacherinfo.html:176
-#: templates/blocks/unical_storage_teacherinfo.html:187
-#: templates/storage_cds_websites_iscriversi.html:146
-#: templates/storage_cds_websites_iscriversi.html:205
-#: templates/storage_cds_websites_opportunita.html:145
-#: templates/storage_cds_websites_opportunita.html:204
-#: templates/storage_cds_websites_organizzazione.html:363
-#: templates/storage_cds_websites_organizzazione.html:422
-#: templates/storage_cds_websites_studiare.html:157
-#: templates/storage_cds_websites_studiare.html:216
-#: templates/storage_cds_websites_studiare.html:420
-#: templates/storage_cds_websites_studiare.html:479
-#: templates/storage_pe_event.html:130
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:176
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:187
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:159
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:218
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:157
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:216
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:375
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:434
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:169
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:228
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:432
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:491
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:132
 msgid "Download"
 msgstr "Scarica"
 
-#: templates/blocks/unical_storage_teacherinfo.html:181
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:181
 msgid "CV (en)"
 msgstr "CV caricato (en)"
 
-#: templates/blocks/unical_storage_teacherinfo.html:205
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:205
 msgid "Curriculum vitae (short)"
 msgstr "Curriculum vitae (breve)"
 
-#: templates/blocks/unical_storage_teacherinfo.html:232
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:232
 msgid "Curriculum vitae (full)"
 msgstr "Curriculum vitae (esteso)"
 
-#: templates/blocks/unical_storage_teacherinfo.html:293
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherinfo.html:292
 msgid "Teaching Materials"
 msgstr "Materiale Didattico"
 
-#: templates/blocks/unical_storage_teacherslist.html:38
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherslist.html:38
 msgid "Course of study"
 msgstr "Corso di studio"
 
-#: templates/blocks/unical_storage_teacherslist.html:142
+#: unicms_unical_storage_handler/templates/blocks/unical_storage_teacherslist.html:142
 msgid "Contract teacher"
 msgstr "Docente a contratto"
 
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:13
-msgid "Statutory"
-msgstr "Statutario"
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:50
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:55
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:231
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:376
+msgid "Constraints"
+msgstr "Vincoli"
 
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:14
-msgid "Alternative"
-msgstr "Alternativo"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:15
-msgid "Part-time"
-msgstr ""
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:107
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:153
-msgid "Insegnamenti a scelta"
-msgstr ""
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:111
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:116
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:157
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:162
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:206
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:211
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:320
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:325
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:442
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:447
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:51
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:56
 msgid "teachings"
 msgstr "insegnamenti"
 
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:122
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:168
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:453
-msgid "teaching optional"
-msgstr "insegnamento opzionale"
+#: unicms_unical_storage_handler/templates/includes/unical_storage_cds_website_studyplan_accordion.html:72
+#, fuzzy
+#| msgid "Code"
+msgid "Cod"
+msgstr "Codice"
 
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:125
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:171
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:456
-msgid "teaching required"
-msgstr "insegnamento obbligatorio"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:128
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:142
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:174
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:188
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:459
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:473
-msgid "ETCS optional"
-msgstr "CFU opzionali"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:131
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:145
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:177
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:191
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:462
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:476
-msgid "ETCS required"
-msgstr "CFU obbligatori"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:136
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:182
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:467
-msgid "teachings optional"
-msgstr "insegnamenti opzionali"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:139
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:185
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:470
-msgid "teachings required"
-msgstr "insegnamenti obbligatori"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:148
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:195
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:480
-msgid "choice between"
-msgstr "a scelta tra"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:276
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:300
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:391
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:422
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:559
-msgid "Valid option"
-msgstr "Opzione valida"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:283
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:400
-msgid "Invalid option"
-msgstr "Opzione non valida"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:303
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:425
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:562
-msgid "Degree course type"
-msgstr "Tipologia corso"
-
-#: templates/includes/unical_storage_cds_website_studyplan_accordion.html:438
-msgid "Courses to chose"
-msgstr "Insegnamenti a scelta"
-
-#: templates/includes/unical_storage_empty.html:5
+#: unicms_unical_storage_handler/templates/includes/unical_storage_empty.html:5
 msgid "Alert"
 msgstr "Attenzione"
 
-#: templates/includes/unical_storage_empty.html:6
+#: unicms_unical_storage_handler/templates/includes/unical_storage_empty.html:6
 msgid "Resource not found"
 msgstr "Risorsa non trovata"
 
-#: templates/includes/unical_storage_history_back.html:5
-#: templates/includes/unical_storage_history_back.html:9
-#: templates/storage_addressbook_info.html:30
-#: templates/storage_addressbook_info.html:34
+#: unicms_unical_storage_handler/templates/includes/unical_storage_history_back.html:5
+#: unicms_unical_storage_handler/templates/includes/unical_storage_history_back.html:9
+#: unicms_unical_storage_handler/templates/storage_addressbook_info.html:30
+#: unicms_unical_storage_handler/templates/storage_addressbook_info.html:34
 msgid "Back to previous page"
 msgstr "Torna alla pagina precedente"
 
-#: templates/includes/unical_storage_loading.html:14
-#: templates/pages/unical_cds_website.html:36
-#: templates/pages/unical_cds_website.html:209
+#: unicms_unical_storage_handler/templates/includes/unical_storage_loading.html:14
+#: unicms_unical_storage_handler/templates/pages/unical_cds_website.html:36
+#: unicms_unical_storage_handler/templates/pages/unical_cds_website.html:209
 msgid "Loading data"
 msgstr "Caricamento dati"
 
-#: templates/pages/unical_cds_website.html:42
-#: templates/pages/unical_cds_website.html:215
+#: unicms_unical_storage_handler/templates/pages/unical_cds_website.html:42
+#: unicms_unical_storage_handler/templates/pages/unical_cds_website.html:215
 msgid "interclass"
 msgstr "interclasse"
 
-#: templates/storage_activity.html:11
-#: templates/storage_cds_website_activity.html:12
+#: unicms_unical_storage_handler/templates/storage_activity.html:11
+#: unicms_unical_storage_handler/templates/storage_cds_website_activity.html:12
 msgid "Activity"
 msgstr "Attività"
 
-#: templates/storage_addressbook_list.html:11
-#: templates/storage_addressbook_list.html:20
+#: unicms_unical_storage_handler/templates/storage_addressbook_list.html:11
+#: unicms_unical_storage_handler/templates/storage_addressbook_list.html:20
 msgid "Address book"
 msgstr "Rubrica"
 
-#: templates/storage_base.html:36 templates/storage_structure_list.html:10
-#: templates/storage_structure_list.html:19
+#: unicms_unical_storage_handler/templates/storage_base.html:36
+#: unicms_unical_storage_handler/templates/storage_structure_list.html:10
+#: unicms_unical_storage_handler/templates/storage_structure_list.html:19
 msgid "Areas and Offices"
 msgstr "Aree e Uffici"
 
-#: templates/storage_base.html:40 templates/storage_base.html:58
-#: templates/storage_base.html:76 templates/storage_base.html:94
-#: templates/storage_base.html:112 templates/storage_base.html:130
-#: templates/storage_base.html:150 templates/storage_base.html:168
-#: templates/storage_base.html:186 templates/storage_base.html:204
-#: templates/storage_base.html:222 templates/storage_base.html:240
-#: templates/storage_base.html:258 templates/storage_base.html:277
+#: unicms_unical_storage_handler/templates/storage_base.html:40
+#: unicms_unical_storage_handler/templates/storage_base.html:58
+#: unicms_unical_storage_handler/templates/storage_base.html:76
+#: unicms_unical_storage_handler/templates/storage_base.html:94
+#: unicms_unical_storage_handler/templates/storage_base.html:112
+#: unicms_unical_storage_handler/templates/storage_base.html:130
+#: unicms_unical_storage_handler/templates/storage_base.html:150
+#: unicms_unical_storage_handler/templates/storage_base.html:168
+#: unicms_unical_storage_handler/templates/storage_base.html:186
+#: unicms_unical_storage_handler/templates/storage_base.html:204
+#: unicms_unical_storage_handler/templates/storage_base.html:222
+#: unicms_unical_storage_handler/templates/storage_base.html:240
+#: unicms_unical_storage_handler/templates/storage_base.html:258
+#: unicms_unical_storage_handler/templates/storage_base.html:277
 msgid "See the list"
 msgstr "Vedi lista"
 
-#: templates/storage_base.html:108
+#: unicms_unical_storage_handler/templates/storage_base.html:108
 msgid "People"
 msgstr "Persone"
 
-#: templates/storage_cds_websites_corso.html:155
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:155
 msgid "Previous academic years"
 msgstr "Anni accademici precedenti"
 
-#: templates/storage_cds_websites_corso.html:157
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:157
 msgid "Current academic year and previous"
 msgstr "Anno accademico corrente e precedenti"
 
-#: templates/storage_cds_websites_corso.html:166
-#: templates/storage_cds_websites_corso.html:309
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:166
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:309
 msgid "Study plan"
 msgstr "Piano di studio"
 
-#: templates/storage_cds_websites_corso.html:209
-#: templates/storage_cds_websites_corso.html:354
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:209
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:354
 msgid "What does it mean?"
 msgstr "Cosa significa?"
 
-#: templates/storage_cds_websites_corso.html:213
-#: templates/storage_cds_websites_corso.html:358
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:213
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:358
 msgid "Statutory study plan"
 msgstr "Piano di studio statutario"
 
-#: templates/storage_cds_websites_corso.html:214
-#: templates/storage_cds_websites_corso.html:359
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:214
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:359
 msgid ""
 "it is the official plan that the course of study attributes automatically to "
 "all enrolled students. In the first modification of the study plan the "
@@ -1527,13 +1458,13 @@ msgstr ""
 "lo studente può variare  le attività all'interno di eventuali gruppi di "
 "materie opzionali e indicare le scelte libere"
 
-#: templates/storage_cds_websites_corso.html:217
-#: templates/storage_cds_websites_corso.html:362
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:217
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:362
 msgid "Alternative study plan"
 msgstr "Piano di studio alternativo"
 
-#: templates/storage_cds_websites_corso.html:218
-#: templates/storage_cds_websites_corso.html:363
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:218
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:363
 msgid ""
 "it is the plan that the student presents by choosing the activities training "
 "within options and free choices, prepared by the course of study, in "
@@ -1543,13 +1474,13 @@ msgstr ""
 "all’interno di opzioni e scelte libere, predisposte dal corso di studio, nel "
 "rispetto di alcuni vincoli"
 
-#: templates/storage_cds_websites_corso.html:221
-#: templates/storage_cds_websites_corso.html:366
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:221
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:366
 msgid "Part-time study plan"
 msgstr "Piano di studio part-time"
 
-#: templates/storage_cds_websites_corso.html:222
-#: templates/storage_cds_websites_corso.html:367
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:222
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:367
 msgid ""
 "is the path of the student who has opted for the part-time regime, typically "
 "with half the number of training credits per year compared to full-time"
@@ -1558,13 +1489,13 @@ msgstr ""
 "tipicamente con la metà del numero di crediti formativi per anno rispetto al "
 "tempo pieno"
 
-#: templates/storage_cds_websites_corso.html:225
-#: templates/storage_cds_websites_corso.html:370
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:225
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:370
 msgid "Activities of your choice"
 msgstr "Attività a scelta"
 
-#: templates/storage_cds_websites_corso.html:226
-#: templates/storage_cds_websites_corso.html:371
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:226
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:371
 msgid ""
 "the student will be able to choose from activities offered by the "
 "university's degree courses"
@@ -1572,13 +1503,13 @@ msgstr ""
 "lo studente potrà scegliere tra attività offerte dai corsi di laurea "
 "dell'ateneo"
 
-#: templates/storage_cds_websites_corso.html:227
-#: templates/storage_cds_websites_corso.html:372
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:227
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:372
 msgid "choice"
 msgstr "scelta"
 
-#: templates/storage_cds_websites_corso.html:228
-#: templates/storage_cds_websites_corso.html:373
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:228
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:373
 msgid ""
 "or within lists predefined by the course of study, according to the rules "
 "indicated in the plan modification web platform."
@@ -1586,13 +1517,8 @@ msgstr ""
 "oppure all'interno di elenchi predefiniti dal corso di studio, secondo le "
 "regole indicate nella piattaforma web di modifica del piano."
 
-#: templates/storage_cds_websites_corso.html:231
-#: templates/storage_cds_websites_corso.html:376
-msgid "Constraints"
-msgstr "Vincoli"
-
-#: templates/storage_cds_websites_corso.html:232
-#: templates/storage_cds_websites_corso.html:377
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:232
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:377
 msgid ""
 "express the minimum/maximum number of training credits to choose within a "
 "group of courses and/or type of degree courses."
@@ -1600,13 +1526,13 @@ msgstr ""
 "esprimono il numero minimo/massimo di crediti formativi da scegliere "
 "all’interno di un gruppo di insegnamenti e/o di tipologia di corsi di laurea."
 
-#: templates/storage_cds_websites_corso.html:235
-#: templates/storage_cds_websites_corso.html:380
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:235
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:380
 msgid "Modification of the study plan"
 msgstr "Modifica del piano di studio"
 
-#: templates/storage_cds_websites_corso.html:236
-#: templates/storage_cds_websites_corso.html:381
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:236
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:381
 msgid ""
 "the student can change the study plan before the start of each semester, in "
 "the relevant time window established by the Department."
@@ -1614,114 +1540,121 @@ msgstr ""
 "lo studente può modificare il piano di studio prima dell’inizio di ogni "
 "semestre, nella relativa finestra temporale stabilita dal Dipartimento."
 
-#: templates/storage_cds_websites_corso.html:237
-#: templates/storage_cds_websites_corso.html:382
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:237
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:382
 msgid "Follow the directions on the page"
 msgstr "Seguire le indicazioni nella pagina"
 
-#: templates/storage_cds_websites_corso.html:238
-#: templates/storage_cds_websites_corso.html:383
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:238
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:383
 msgid "of the site"
 msgstr "del sito"
 
-#: templates/storage_cds_websites_corso.html:239
-#: templates/storage_cds_websites_corso.html:384
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:239
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:384
 msgid "For more details, please see"
 msgstr "Per maggiori dettagli, consultare il"
 
-#: templates/storage_cds_websites_corso.html:241
-#: templates/storage_cds_websites_corso.html:243
-#: templates/storage_cds_websites_corso.html:386
-#: templates/storage_cds_websites_corso.html:388
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:241
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:243
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:386
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:388
 msgid "Didactic regulation"
 msgstr "Regolamento didattico"
 
-#: templates/storage_cds_websites_corso.html:244
-#: templates/storage_cds_websites_corso.html:389
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:244
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:389
 msgid "of the course and the"
 msgstr "del corso e il"
 
-#: templates/storage_cds_websites_corso.html:246
-#: templates/storage_cds_websites_corso.html:248
-#: templates/storage_cds_websites_corso.html:391
-#: templates/storage_cds_websites_corso.html:393
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:246
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:248
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:391
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:393
 msgid "Study manifesto"
 msgstr "Manifesto degli studi"
 
-#: templates/storage_cds_websites_corso.html:296
+#: unicms_unical_storage_handler/templates/storage_cds_websites_corso.html:296
 msgid "Choose an academic year"
 msgstr "Scegli un anno accademico"
 
-#: templates/storage_cds_websites_iscriversi.html:153
-#: templates/storage_cds_websites_iscriversi.html:212
-#: templates/storage_cds_websites_opportunita.html:152
-#: templates/storage_cds_websites_opportunita.html:211
-#: templates/storage_cds_websites_organizzazione.html:370
-#: templates/storage_cds_websites_organizzazione.html:429
-#: templates/storage_cds_websites_studiare.html:164
-#: templates/storage_cds_websites_studiare.html:223
-#: templates/storage_cds_websites_studiare.html:427
-#: templates/storage_cds_websites_studiare.html:486
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:115
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:114
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:332
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:126
+msgid "Edit"
+msgstr ""
+
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:166
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:225
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:164
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:223
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:382
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:441
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:176
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:235
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:439
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:498
 msgid "Open"
 msgstr ""
 
-#: templates/storage_cds_websites_iscriversi.html:160
-#: templates/storage_cds_websites_iscriversi.html:219
-#: templates/storage_cds_websites_opportunita.html:159
-#: templates/storage_cds_websites_opportunita.html:218
-#: templates/storage_cds_websites_organizzazione.html:377
-#: templates/storage_cds_websites_organizzazione.html:436
-#: templates/storage_cds_websites_studiare.html:171
-#: templates/storage_cds_websites_studiare.html:230
-#: templates/storage_cds_websites_studiare.html:434
-#: templates/storage_cds_websites_studiare.html:493
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:173
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:232
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:171
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:230
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:389
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:448
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:183
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:242
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:446
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:505
 msgid "Watch video"
 msgstr "Guarda il video"
 
-#: templates/storage_cds_websites_iscriversi.html:167
-#: templates/storage_cds_websites_iscriversi.html:226
-#: templates/storage_cds_websites_opportunita.html:166
-#: templates/storage_cds_websites_opportunita.html:225
-#: templates/storage_cds_websites_organizzazione.html:384
-#: templates/storage_cds_websites_organizzazione.html:443
-#: templates/storage_cds_websites_studiare.html:178
-#: templates/storage_cds_websites_studiare.html:237
-#: templates/storage_cds_websites_studiare.html:441
-#: templates/storage_cds_websites_studiare.html:500
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:180
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:239
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:178
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:237
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:396
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:455
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:190
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:249
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:453
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:512
 msgid "Open URL"
 msgstr ""
 
-#: templates/storage_cds_websites_iscriversi.html:174
-#: templates/storage_cds_websites_iscriversi.html:233
-#: templates/storage_cds_websites_opportunita.html:173
-#: templates/storage_cds_websites_opportunita.html:232
-#: templates/storage_cds_websites_organizzazione.html:391
-#: templates/storage_cds_websites_organizzazione.html:450
-#: templates/storage_cds_websites_studiare.html:185
-#: templates/storage_cds_websites_studiare.html:244
-#: templates/storage_cds_websites_studiare.html:448
-#: templates/storage_cds_websites_studiare.html:507
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:187
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:246
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:185
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:244
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:403
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:462
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:197
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:256
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:460
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:519
 msgid "Send email"
 msgstr ""
 
-#: templates/storage_cds_websites_iscriversi.html:181
-#: templates/storage_cds_websites_iscriversi.html:240
-#: templates/storage_cds_websites_opportunita.html:180
-#: templates/storage_cds_websites_opportunita.html:239
-#: templates/storage_cds_websites_organizzazione.html:398
-#: templates/storage_cds_websites_organizzazione.html:457
-#: templates/storage_cds_websites_studiare.html:192
-#: templates/storage_cds_websites_studiare.html:251
-#: templates/storage_cds_websites_studiare.html:455
-#: templates/storage_cds_websites_studiare.html:514
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:194
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:253
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:192
+#: unicms_unical_storage_handler/templates/storage_cds_websites_opportunita.html:251
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:410
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:469
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:204
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:263
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:467
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:526
 msgid "Open ticket"
 msgstr ""
 
-#: templates/storage_cds_websites_iscriversi.html:270
+#: unicms_unical_storage_handler/templates/storage_cds_websites_iscriversi.html:283
 msgid "Informations"
 msgstr "Informazioni"
 
-#: templates/storage_cds_websites_isodid.html:140
+#: unicms_unical_storage_handler/templates/storage_cds_websites_isodid.html:140
 msgid ""
 "No data available for the selected year. It is possible to consult those "
 "from previous years or select a different degree course code"
@@ -1730,7 +1663,7 @@ msgstr ""
 "quelli degli anni precedenti o selezionare un codice di corso di laurea "
 "differente"
 
-#: templates/storage_cds_websites_isodid.html:142
+#: unicms_unical_storage_handler/templates/storage_cds_websites_isodid.html:142
 msgid ""
 "No data available for the selected year. It is possible to consult those "
 "from previous years"
@@ -1738,72 +1671,80 @@ msgstr ""
 "Nessun dato disponibile per l'anno selezionato. E' possibile consultare "
 "quelli degli anni precedenti"
 
-#: templates/storage_cds_websites_organizzazione.html:477
-#: templates/storage_cds_websites_studiare.html:271
+#: unicms_unical_storage_handler/templates/storage_cds_websites_organizzazione.html:489
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare.html:283
 msgid "Consult the page with study plans"
 msgstr "Consulta la pagina con i piani di studio"
 
-#: templates/storage_cds_websites_prospect.html:152
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:152
 msgid "course in brief"
 msgstr "corso in pillole"
 
-#: templates/storage_cds_websites_prospect.html:169
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:169
 msgid "subjects"
 msgstr "cosa si studia"
 
-#: templates/storage_cds_websites_prospect.html:186
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:186
 msgid "who is eligible for the course"
 msgstr "chi può accedere al corso"
 
-#: templates/storage_cds_websites_prospect.html:236
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:236
 msgid "how to enroll"
 msgstr "come iscriversi"
 
-#: templates/storage_cds_websites_prospect.html:253
-msgid "download materials"
-msgstr "scarica materiali"
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:253
+msgid "helpful links"
+msgstr "link utili"
 
-#: templates/storage_cds_websites_prospect.html:282
-#: templates/storage_cds_websites_prospect.html:288
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:282
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:288
 msgid "request info"
 msgstr "richiedi info"
 
-#: templates/storage_cds_websites_prospect.html:298
-#: templates/storage_cds_websites_prospect.html:304
-#: templates/storage_cds_websites_prospect.html:317
-#: templates/storage_cds_websites_prospect.html:323
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:298
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:304
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:317
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:323
 msgid "Course website"
 msgstr "Sito web del corso"
 
-#: templates/storage_cds_websites_prospect.html:368
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:368
 msgid "Access test"
 msgstr "Test di accesso"
 
-#: templates/storage_cds_websites_prospect.html:573
-msgid "Fees, contributions and excemptions"
-msgstr "Tasse e contributi"
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:581
+msgid "Student tuition fees"
+msgstr "Contribuzione studentesca"
 
-#: templates/storage_cds_websites_prospect.html:831
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:584
+msgid "Scholarships: your future without financial barriers"
+msgstr "Borse di studio: il tuo futuro senza ostacoli economici"
+
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:587
+msgid "Benefits: your commitment deserves to be rewarded"
+msgstr "Agevolazioni: il tuo impegno merita di essere premiato"
+
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:845
 msgid "Discover the career of former students"
 msgstr "Scopri la carriera degli ex studenti del corso"
 
-#: templates/storage_cds_websites_prospect.html:849
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:867
 msgid "Click here"
 msgstr "Clicca qui"
 
-#: templates/storage_cds_websites_prospect.html:864
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:886
 msgid "Life on Campus"
 msgstr "Vita nel Campus"
 
-#: templates/storage_cds_websites_prospect.html:869
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:891
 msgid "Services to students"
 msgstr "Servizi agli studenti"
 
-#: templates/storage_cds_websites_prospect.html:874
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:896
 msgid "Residential Centre"
 msgstr "Centro Residenziale"
 
-#: templates/storage_cds_websites_prospect.html:888
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:910
 msgid ""
 "On the largest and most equipped campus in Italy, you can experience a "
 "unique university community, sharing educational, recreational, sporting and "
@@ -1819,13 +1760,13 @@ msgstr ""
 "bar, punti ristoro e altri spazi aggregativi. Una cittadella che consente di "
 "vivere una straordinaria esperienza umana, oltre che formativa."
 
-#: templates/storage_cds_websites_prospect.html:893
-#: templates/storage_cds_websites_prospect.html:911
-#: templates/storage_cds_websites_prospect.html:929
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:915
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:933
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:951
 msgid "Discover more"
 msgstr "Scopri di più"
 
-#: templates/storage_cds_websites_prospect.html:906
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:928
 msgid ""
 "A citadel that hosts those who live on the Campus in the best possible way, "
 "because it offers multiple services for study and for individual and "
@@ -1839,7 +1780,7 @@ msgstr ""
 "counselling e di inclusione. Nel Campus vi sono anche un centro sanitario, "
 "un ufficio postale, uno sportello bancario e uno spazio per il silenzio."
 
-#: templates/storage_cds_websites_prospect.html:924
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:946
 msgid ""
 "A vital articulation of the Athenaeum that completes and enhances the offer "
 "of the University of Calabria and realises the idea of an Anglo-Saxon type "
@@ -1860,212 +1801,258 @@ msgstr ""
 "gratuiti, sale giochi e palestre; sono disponibili, altresì, servizi di "
 "lavanderia e di noleggio bici."
 
-#: templates/storage_cds_websites_prospect.html:944
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:966
 msgid "Request information for this course"
 msgstr "Richiedi informazioni per questo corso"
 
-#: templates/storage_cds_websites_prospect.html:986
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:1008
 msgid "Submit"
 msgstr "Invia"
 
-#: templates/storage_cds_websites_prospect.html:994
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:1016
 msgid "Confirm"
 msgstr "Conferma"
 
-#: templates/storage_cds_websites_prospect.html:1004
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:1026
 msgid "Do you want to confirm the entered data?"
 msgstr "Vuoi confermare i dati immessi?"
 
-#: templates/storage_cds_websites_prospect.html:1011
+#: unicms_unical_storage_handler/templates/storage_cds_websites_prospect.html:1033
 msgid "Yes, proceed"
 msgstr "Si, procedi"
 
-#: templates/storage_cds_websites_studiare_calendari.html:91
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:91
 msgid "Change academic year"
 msgstr "Cambia anno accademico"
 
-#: templates/storage_cds_websites_studiare_calendari.html:100
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:100
 msgid "Show past events"
 msgstr "Mostra eventi passati"
 
-#: templates/storage_cds_websites_studiare_calendari.html:131
-#: templates/storage_cds_websites_studiare_orari.html:105
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:131
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:105
 msgid "Degree course year"
 msgstr "Anno del corso di laurea"
 
-#: templates/storage_cds_websites_studiare_calendari.html:152
-#: templates/storage_cds_websites_studiare_calendari.html:168
-#: templates/storage_cds_websites_studiare_orari.html:128
-#: templates/storage_cds_websites_studiare_orari.html:144
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:152
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:168
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:128
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:144
 msgid "Choose a teaching"
 msgstr "Scegli un insegnamento"
 
-#: templates/storage_cds_websites_studiare_calendari.html:175
-#: templates/storage_cds_websites_studiare_orari.html:187
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:175
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:187
 msgid "No teaching available for the selected period in the academic year"
 msgstr ""
 "Nessun insegnamento disponibile per il periodo selezionato nell'anno "
 "accademico"
 
-#: templates/storage_cds_websites_studiare_calendari.html:199
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:199
 msgid "Confirmed"
 msgstr "Confermato"
 
-#: templates/storage_cds_websites_studiare_calendari.html:202
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:202
 msgid "To be confirmed"
 msgstr "Da confermare"
 
-#: templates/storage_cds_websites_studiare_calendari.html:205
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:205
 msgid "Esse3"
 msgstr ""
 
-#: templates/storage_cds_websites_studiare_calendari.html:208
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:208
 msgid "University Planner"
 msgstr ""
 
-#: templates/storage_cds_websites_studiare_calendari.html:220
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:220
 msgid "Description"
 msgstr "Descrizione"
 
-#: templates/storage_cds_websites_studiare_calendari.html:226
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:226
 msgid "Hour"
 msgstr "Ora"
 
-#: templates/storage_cds_websites_studiare_calendari.html:246
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:246
 msgid "Subscriptions"
 msgstr "Iscrizioni"
 
-#: templates/storage_cds_websites_studiare_calendari.html:249
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:249
 msgid "Prenotazioni"
 msgstr ""
 
-#: templates/storage_cds_websites_studiare_calendari.html:250
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:250
 msgid "dal"
 msgstr ""
 
-#: templates/storage_cds_websites_studiare_calendari.html:252
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_calendari.html:252
 msgid "al"
 msgstr ""
 
-#: templates/storage_cds_websites_studiare_orari.html:174
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:174
 msgid "Location"
 msgstr "Aula"
 
-#: templates/storage_cds_websites_studiare_orari.html:205
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:205
 msgid "Calendar"
 msgstr "Calendario"
 
-#: templates/storage_cds_websites_studiare_orari.html:212
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:212
 msgid "List"
 msgstr "Lista"
 
-#: templates/storage_cds_websites_studiare_orari.html:274
-#: templates/storage_cds_websites_studiare_orari.html:352
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:274
+#: unicms_unical_storage_handler/templates/storage_cds_websites_studiare_orari.html:352
 msgid "Go to the online lesson"
 msgstr "Vai alla lezione online"
 
-#: templates/storage_cdsinfo.html:11
+#: unicms_unical_storage_handler/templates/storage_cdsinfo.html:11
 msgid "Course detail"
 msgstr "Dettagli del corso"
 
-#: templates/storage_cdslist.html:10 templates/storage_cdslist.html:19
+#: unicms_unical_storage_handler/templates/storage_cdslist.html:10
+#: unicms_unical_storage_handler/templates/storage_cdslist.html:19
 msgid "Training offer"
 msgstr "Offerta formativa"
 
-#: templates/storage_departments_info.html:11
+#: unicms_unical_storage_handler/templates/storage_departments_info.html:11
 msgid "Department detail"
 msgstr "Dettagli del dipartimento"
 
-#: templates/storage_departments_list.html:10
-#: templates/storage_departments_list.html:19
+#: unicms_unical_storage_handler/templates/storage_departments_list.html:10
+#: unicms_unical_storage_handler/templates/storage_departments_list.html:19
 msgid "Departments"
 msgstr "Dipartimenti"
 
-#: templates/storage_high_formation_master_info.html:11
+#: unicms_unical_storage_handler/templates/storage_high_formation_master_info.html:11
 msgid "High Formation Master"
 msgstr "Master e Alta formazione"
 
-#: templates/storage_high_formation_master_info.html:43
-#: templates/storage_high_formation_masters_list.html:43
+#: unicms_unical_storage_handler/templates/storage_high_formation_master_info.html:43
+#: unicms_unical_storage_handler/templates/storage_high_formation_masters_list.html:43
 msgid "Master's degrees announcements"
 msgstr "Annunci lauree magistrali"
 
-#: templates/storage_high_formation_master_info.html:48
-#: templates/storage_high_formation_masters_list.html:48
+#: unicms_unical_storage_handler/templates/storage_high_formation_master_info.html:48
+#: unicms_unical_storage_handler/templates/storage_high_formation_masters_list.html:48
 msgid "Advanced training courses announcements"
 msgstr "Annunci corsi alta formazione"
 
-#: templates/storage_laboratory_info.html:11
+#: unicms_unical_storage_handler/templates/storage_laboratory_info.html:11
 msgid "Laboratory detail"
 msgstr "Dettagli laboratorio"
 
-#: templates/storage_pe_event.html:12
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:12
 msgid "Event"
 msgstr "Iniziativa"
 
-#: templates/storage_pe_event.html:71
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:71
 msgid "Referent"
 msgstr "Referente"
 
-#: templates/storage_pe_event.html:75
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:75
 msgid "Geographical dimension"
 msgstr "Dimensione geografica"
 
-#: templates/storage_pe_event.html:79
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:79
 msgid "Recipients"
 msgstr "Destinatari"
 
-#: templates/storage_pe_event.html:92
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:92
 msgid "Organizing subject"
 msgstr "Ente organizzatore"
 
-#: templates/storage_pe_event.html:96
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:96
 msgid "Goals"
 msgstr "Obiettivi"
 
-#: templates/storage_pe_event.html:106
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:106
 msgid "Involved personnel"
 msgstr "Personale coinvolto"
 
-#: templates/storage_pe_event.html:116
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:116
 msgid "Involved structures"
 msgstr "Strutture coinvolte"
 
-#: templates/storage_pe_event.html:126
+#: unicms_unical_storage_handler/templates/storage_pe_event.html:126
 msgid "Poster"
 msgstr "Locandina"
 
-#: templates/storage_phd_activities_info.html:10
+#: unicms_unical_storage_handler/templates/storage_phd_activities_info.html:10
 msgid "PhD Activity"
 msgstr "Attività del Dottorato"
 
-#: templates/storage_projects_info.html:11
+#: unicms_unical_storage_handler/templates/storage_projects_info.html:11
 msgid "Project detail"
 msgstr "Dettagli progetto"
 
-#: templates/storage_publications_info.html:11
+#: unicms_unical_storage_handler/templates/storage_publications_info.html:11
 msgid "Publication detail"
 msgstr "Dettagli pubblicazione"
 
-#: templates/storage_spinoff_info.html:11
+#: unicms_unical_storage_handler/templates/storage_spinoff_info.html:11
 msgid "Company detail"
 msgstr "Dettagli impresa"
 
-#: templates/storage_structure_info.html:11
+#: unicms_unical_storage_handler/templates/storage_structure_info.html:11
 msgid "Structure detail"
 msgstr "Dettagli struttura"
 
-#: templates/widgets/captcha.html:32
+#: unicms_unical_storage_handler/templates/widgets/captcha.html:32
 msgid "REFRESH"
 msgstr ""
 
-#: templates/widgets/captcha.html:44
+#: unicms_unical_storage_handler/templates/widgets/captcha.html:44
 msgid "Insert CaPTCHA here"
 msgstr ""
 
-#: templates/widgets/captcha.html:54
+#: unicms_unical_storage_handler/templates/widgets/captcha.html:54
 msgid "Enter the value represented in the CaPTCHA image"
 msgstr ""
+
+#~ msgid "download materials"
+#~ msgstr "scarica materiali"
+
+#~ msgid "Statutory"
+#~ msgstr "Statutario"
+
+#~ msgid "Alternative"
+#~ msgstr "Alternativo"
+
+#~ msgid "teaching optional"
+#~ msgstr "insegnamento opzionale"
+
+#~ msgid "teaching required"
+#~ msgstr "insegnamento obbligatorio"
+
+#~ msgid "ETCS optional"
+#~ msgstr "CFU opzionali"
+
+#~ msgid "ETCS required"
+#~ msgstr "CFU obbligatori"
+
+#~ msgid "teachings optional"
+#~ msgstr "insegnamenti opzionali"
+
+#~ msgid "teachings required"
+#~ msgstr "insegnamenti obbligatori"
+
+#~ msgid "choice between"
+#~ msgstr "a scelta tra"
+
+#~ msgid "Valid option"
+#~ msgstr "Opzione valida"
+
+#~ msgid "Invalid option"
+#~ msgstr "Opzione non valida"
+
+#~ msgid "Degree course type"
+#~ msgstr "Tipologia corso"
+
+#~ msgid "Courses to chose"
+#~ msgstr "Insegnamenti a scelta"
+
+#~ msgid "Fees, contributions and excemptions"
+#~ msgstr "Tasse e contributi"
 
 #~ msgid "Include exams for not offered teachings"
 #~ msgstr "Includere gli esami per gli insegnamenti non erogati"
