@@ -12,6 +12,7 @@ from django.http import Http404, HttpResponse, HttpResponseRedirect
 from django.middleware.csrf import get_token
 from django.shortcuts import get_object_or_404, redirect
 from django.template import Context, Template
+from django.template.defaultfilters import linebreaksbr
 from django.utils.html import format_html
 from django.utils.text import slugify
 from django.utils.translation import gettext_lazy as _
@@ -1217,7 +1218,7 @@ class CdsWebsitesProspectHandler(CdsWebsiteBaseHandler):
                             name,
                             form.cleaned_data["email"],
                             form.cleaned_data["phone"],
-                            form.cleaned_data["message"],
+                            linebreaksbr(form.cleaned_data["message"]),
                         )
                         from_email = settings.EMAIL_SENDER
                         to = CMS_STORAGE_CDS_WEBSITE_PROSPECT_EMAIL_RECIPIENTS
@@ -1242,7 +1243,8 @@ class CdsWebsitesProspectHandler(CdsWebsiteBaseHandler):
                         )
 
                         self.redirect = True
-                    except:
+                    except Exception:
+                        logger.exception("Prospect contact email not sent")
                         messages.add_message(
                             self.request,
                             messages.ERROR,
