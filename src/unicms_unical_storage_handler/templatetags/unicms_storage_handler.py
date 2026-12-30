@@ -1,11 +1,11 @@
 import logging
 
-import requests
 from cms.contexts.models import WebPath, WebSite
 from django import template
 from django.conf import settings
 
 from .. import settings as app_settings
+from ..api_client import StorageAPIError, get_json
 from ..models import WebPathCdsCod
 
 logger = logging.getLogger(__name__)
@@ -14,9 +14,6 @@ register = template.Library()
 
 ALLOWED_UNICMS_SITES = getattr(
     settings, "ALLOWED_UNICMS_SITES", app_settings.ALLOWED_UNICMS_SITES
-)
-CMS_STORAGE_BASE_API = getattr(
-    settings, "CMS_STORAGE_BASE_API", app_settings.CMS_STORAGE_BASE_API
 )
 CMS_STORAGE_CDS_WEBSITE_PROSPECT_DOCS = getattr(
     settings,
@@ -143,15 +140,7 @@ def get_cds_website_root_path(cds_cod=None):
 
 
 def _cds_is_expired(cds_cod):
-    cds_expired_api = getattr(
-        settings,
-        "CMS_STORAGE_CDS_EXPIRED_API",
-        app_settings.CMS_STORAGE_CDS_EXPIRED_API,
-    )
-    cds_expired = requests.get(
-        f"{CMS_STORAGE_BASE_API}{cds_expired_api}?page_size=200"
-    ).json()["results"]
-    for ce in cds_expired:
+    for ce in get_cds_websites_expired():
         if ce["CdsCod"] == cds_cod:
             return ce["LastErogationYear"]
     return None
@@ -177,37 +166,28 @@ def get_cds_website_new_year(cds_cod):
 
 @register.simple_tag
 def get_cds_websites_expired():
-    cds_expired_api = getattr(
-        settings,
-        "CMS_STORAGE_CDS_EXPIRED_API",
-        app_settings.CMS_STORAGE_CDS_EXPIRED_API,
-    )
-    cds_expired = requests.get(f"{CMS_STORAGE_BASE_API}{cds_expired_api}?page_size=200")
-    return cds_expired.json()["results"]
+    url = storage_api_root("CMS_STORAGE_CDS_EXPIRED_API")
+    try:
+        return get_json(f"{url}?page_size=200")["results"]
+    except StorageAPIError:
+        return []
 
 
 @register.simple_tag
 def get_cds_websites_morph():
-    cds_morph_api = getattr(
-        settings,
-        "CMS_STORAGE_CDS_MORPH_LIST_API",
-        app_settings.CMS_STORAGE_CDS_MORPH_LIST_API,
-    )
-    cds_morph_list = requests.get(f"{CMS_STORAGE_BASE_API}{cds_morph_api}")
-    return cds_morph_list.json()
+    try:
+        return get_json(storage_api_root("CMS_STORAGE_CDS_MORPH_LIST_API"))
+    except StorageAPIError:
+        return {}
 
 
 @register.simple_tag
 def get_cds_website_morph(cds_cod):
-    cds_morph_api = getattr(
-        settings,
-        "CMS_STORAGE_CDS_MORPH_DETAIL_API",
-        app_settings.CMS_STORAGE_CDS_MORPH_DETAIL_API,
-    )
-    cds_morph_list = requests.get(
-        f"{CMS_STORAGE_BASE_API}{cds_morph_api.format(cds_cod)}"
-    )
-    return cds_morph_list.json()
+    url = storage_api_root("CMS_STORAGE_CDS_MORPH_DETAIL_API").format(cds_cod)
+    try:
+        return get_json(url)
+    except StorageAPIError:
+        return []
 
 
 @register.simple_tag

@@ -140,6 +140,12 @@ CMS_STORAGE_APP_REGEXP_URLPATHS = {
 CMS_STORAGE_ROOT_API = "http://localhost:9000"
 CMS_STORAGE_BASE_API = f"{CMS_STORAGE_ROOT_API}/api/ricerca/"
 
+# server side calls to the API (seconds)
+CMS_STORAGE_API_TIMEOUT = 5
+CMS_STORAGE_API_LONG_TIMEOUT = 30  # sitemap and admin import
+CMS_STORAGE_API_CACHE_TIMEOUT = 60 * 5
+CMS_STORAGE_API_CACHE_SITEMAP = 60 * 60 * 12  # addressbook sitemap
+
 CMS_STORAGE_ACADEMICYEARS_API = "academicyears/"
 CMS_STORAGE_ACTIVITY_API = "activities/"
 CMS_STORAGE_ADDRESSBOOK_API = "addressbook/"

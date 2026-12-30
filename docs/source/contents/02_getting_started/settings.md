@@ -168,6 +168,18 @@ PUBLICATIONS_INFO_NOT_SHOW = ['PublicationId', 'PublicationAbstract',
 INITIAL_STRUCTURE_FATHER = ''
 ````
 
+Server side calls to the API: timeouts and cache durations, in seconds.
+These can be overridden.
+````
+CMS_STORAGE_API_TIMEOUT = 5
+CMS_STORAGE_API_LONG_TIMEOUT = 30 # sitemap and admin import
+CMS_STORAGE_API_CACHE_TIMEOUT = 60 * 5
+CMS_STORAGE_API_CACHE_SITEMAP = 60 * 60 * 12 # addressbook sitemap
+````
+
+Responses are stored in the Django default cache. In production use a shared
+backend (e.g. Redis): the Django default one is not shared between processes.
+
 Almalaurea trasparenza link. This can be overridden.
 ````
 # ALMALAUREA Link

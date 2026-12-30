@@ -1,5 +1,3 @@
-import requests
-
 from django.apps import apps
 from django.conf import settings
 from django.contrib import messages
@@ -17,8 +15,10 @@ from cms.contexts.models import WebPath
 from cms.pages.models import Page, PageBlock
 from cms.templates.models import PageTemplate
 
+from . api_client import get_json
 from . forms import CdsWebsiteCreationYear
 from . models import *
+from . settings import CMS_STORAGE_API_LONG_TIMEOUT
 
 
 @transaction.atomic
@@ -32,10 +32,11 @@ def create_course_websites(request):
             root_id = form.cleaned_data['webpath']
             template = form.cleaned_data['template']
             try:
+                timeout = getattr(settings, 'CMS_STORAGE_API_LONG_TIMEOUT', CMS_STORAGE_API_LONG_TIMEOUT)
                 # call source api to retrieve courses list
-                courses = requests.get(api_source).json()['results']
+                courses = get_json(api_source, timeout=timeout, cache_timeout=0)['results']
                 # call source api to retrieve morphed courses list
-                morphed_courses = requests.get(api_morph_source).json()
+                morphed_courses = get_json(api_morph_source, timeout=timeout, cache_timeout=0)
                 if not courses:
                     messages.success(request, _("No courses to import"))
                 else:

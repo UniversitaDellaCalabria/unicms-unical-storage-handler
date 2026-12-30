@@ -44,7 +44,7 @@
             {% endcomment %}
             <div class="col-12 my-3 my-lg-0">
                 <h2 class="lighter">
-                    {% if page_title %}{{ page_title }}{% else %}[[ item.Name ]]{% endif %}
+                    {% if person_data %}{{ page_title }}{% else %}[[ item.Name ]]{% endif %}
                 </h2>
                 <h3 class="lighter" v-if="special_roles.includes(item.ProfileId)">
                     [[ item.ProfileDescription ]]
@@ -54,7 +54,7 @@
                 </h3>
             </div>
         </div>
-        {% if page_title %}
+        {% if person_data %}
         <div class="text-end">
             {% include "includes/social_share.html" with share_title=page_title share_url=request.build_absolute_uri %}
         </div>

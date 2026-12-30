@@ -2,7 +2,6 @@ import json
 import logging
 import urllib
 
-import requests
 from cms.contexts.handlers import BaseContentHandler
 from cms.contexts.models import WebPath
 from cms.contexts.utils import contextualize_template, sanitize_path
@@ -17,6 +16,7 @@ from django.template import Context, Template
 from django.utils.text import slugify
 from django.utils.translation import gettext_lazy as _
 
+from .api_client import StorageAPIError, StorageAPINotFound, get_json
 from .forms import DynCdsWebsiteContactForm
 from .models import WebPathCdsCod
 from .settings import *
@@ -266,6 +266,20 @@ CDS_WEBSITE_PROSPECT_CURRENT_YEAR = getattr(
 HIGH_FORMATION_YEAR = getattr(settings, "HIGH_FORMATION_YEAR", HIGH_FORMATION_YEAR)
 
 
+def service_unavailable():
+    """
+    Temporary error: search engines keep the page and retry later
+    """
+    response = HttpResponse(
+        "Servizio temporaneamente non disponibile, riprovare tra qualche minuto. "
+        "Service temporarily unavailable, please try again in a few minutes.",
+        content_type="text/plain; charset=utf-8",
+        status=503,
+    )
+    response["Retry-After"] = "120"
+    return response
+
+
 class BaseStorageHandler(BaseContentHandler):
     template = "storage_base.html"
 
@@ -456,10 +470,21 @@ class TeacherInfoViewHandler(BaseStorageHandler):
         special_roles = getattr(
             settings, "ADDRESSBOOK_SPECIAL_ROLES", ADDRESSBOOK_SPECIAL_ROLES
         )
-        url = f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_TEACHER_API}{self.code}/?lang={self.request.LANGUAGE_CODE}"
+        # templates add the lang parameter to this url
+        url = f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_TEACHER_API}{self.code}/"
         self.data["url"] = url
+        self.data["code"] = self.code
         self.data["studyactivities_api"] = f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_ACTIVITY_API}?teacher_matricola={self.code}&lang={self.request.LANGUAGE_CODE}"
-        teacher_data = requests.get(f"{url}").json()
+        try:
+            teacher_data = get_json(f"{url}?lang={self.request.LANGUAGE_CODE}")
+        except StorageAPINotFound:
+            raise Http404("Unknown teacher")
+        except StorageAPIError:
+            # without teacher_data the template calls the API by itself
+            self.data["page_title"] = CMS_STORAGE_TEACHERS_LABEL
+            return super().as_view()
+        if not teacher_data["results"]:
+            raise Http404("Unknown teacher")
         self.data["teacher_name"] = (
             f"{teacher_data['results']['TeacherFirstName']} {teacher_data['results']['TeacherLastName']}"
         )
@@ -473,7 +498,6 @@ class TeacherInfoViewHandler(BaseStorageHandler):
             f"{teacher_data['results']['TeacherDepartmentName']} - {teacher_data['results']['TeacherSSDCod']} {teacher_data['results']['TeacherSSDDescription']}"
         )
         self.data["teacher_data"] = json.dumps(teacher_data)
-        self.data["code"] = self.code
         return super().as_view()
 
     @property
@@ -528,9 +552,19 @@ class AddressbookInfoViewHandler(BaseStorageHandler):
         self.code = self.match_dict.get("code", "")
 
     def as_view(self):
-        url = f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_ADDRESSBOOK_API}{self.code}/?lang={self.request.LANGUAGE_CODE}"
+        # templates add the lang parameter to this url
+        url = f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_ADDRESSBOOK_API}{self.code}/"
         self.data["url"] = url
-        person_data = requests.get(f"{url}").json()
+        try:
+            person_data = get_json(f"{url}?lang={self.request.LANGUAGE_CODE}")
+        except StorageAPINotFound:
+            raise Http404("Unknown person")
+        except StorageAPIError:
+            # without person_data the template calls the API by itself
+            self.data["page_title"] = CMS_STORAGE_ADDRESSBOOK_LABEL
+            return super().as_view()
+        if not person_data["results"]:
+            raise Http404("Unknown person")
         self.data["page_title"] = person_data["results"]["Name"]
         office = f"{person_data['results']['OfficeReference'][0] if person_data['results']['OfficeReference'] else ''}"
         email = f"{person_data['results']['Email'][0] if person_data['results']['Email'] else ''}"
@@ -1098,6 +1132,37 @@ class CdsWebsiteBaseHandler(BaseContentHandler):
         return self.webpath.get_full_path()
 
 
+def _cds_is_expired(cds_cod):
+    cds_expired = get_json(
+        f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_EXPIRED_API}?page_size=200"
+    )["results"]
+    return any(ce["CdsCod"] == cds_cod for ce in cds_expired)
+
+
+def _get_new_cds_cod(cds_cod):
+    """
+    Return the new code of a morphed study course, None if it isn't morphed
+    """
+    cds_morphed = get_json(f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_MORPH_LIST_API}")
+    for new_cds in cds_morphed:
+        if cds_cod in cds_morphed[new_cds]:
+            return new_cds
+    return None
+
+
+def _get_prospect_cds(cds_cod):
+    """
+    Return the study course data, None if it doesn't exist
+    """
+    try:
+        results = get_json(
+            f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_VIEW_PREFIX_PATH}/?cdscod={cds_cod}&academicyear={CDS_WEBSITE_PROSPECT_CURRENT_YEAR}&format=json"
+        )["results"]
+    except StorageAPINotFound:
+        return None
+    return results[0] if results else None
+
+
 class CdsWebsitesProspectHandler(CdsWebsiteBaseHandler):
     template = "storage_cds_websites_prospect.html"
 
@@ -1113,38 +1178,28 @@ class CdsWebsitesProspectHandler(CdsWebsiteBaseHandler):
     def __init__(self, **kwargs):
         self.redirect = False
         self.redirect_url = ""
+        self.unavailable = False
         self.cds_cod = kwargs["cds_cod"]
 
-        # old study course!
-        cds_expired = requests.get(
-            f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_EXPIRED_API}?page_size=200"
-        ).json()["results"]
-        for ce in cds_expired:
-            if ce["CdsCod"] == self.cds_cod:
+        try:
+            # old study course!
+            if _cds_is_expired(self.cds_cod):
                 raise Http404
 
-        # morphed study course!
-        cds_morphed = requests.get(
-            f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_MORPH_LIST_API}?page_size=200"
-        ).json()
-        for cm in cds_morphed:
-            if self.cds_cod in cds_morphed[cm]:
+            # morphed study course!
+            new_cds = _get_new_cds_cod(self.cds_cod)
+            if new_cds:
                 self.redirect = True
-                self.redirect_url = f"/{CMS_STORAGE_CDS_WEBSITES_BASE_PATH}/{cm}/{CMS_STORAGE_CDS_WEBSITES_REDIRECT_VIEW_PREFIX_PATH}/{CMS_STORAGE_CDS_WEBSITES_PROSPECT_VIEW_PREFIX_PATH}/"
+                self.redirect_url = f"/{CMS_STORAGE_CDS_WEBSITES_BASE_PATH}/{new_cds}/{CMS_STORAGE_CDS_WEBSITES_REDIRECT_VIEW_PREFIX_PATH}/{CMS_STORAGE_CDS_WEBSITES_PROSPECT_VIEW_PREFIX_PATH}/"
+            else:
+                self.cds_json = _get_prospect_cds(self.cds_cod)
+        except StorageAPIError:
+            self.unavailable = True
+            return
 
         if not self.redirect:
-            cds_data = requests.get(
-                f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_VIEW_PREFIX_PATH}/?cdscod={self.cds_cod}&academicyear={CDS_WEBSITE_PROSPECT_CURRENT_YEAR}&format=json",
-                timeout=5,
-            )
-            if (
-                not cds_data
-                or not cds_data.json()["results"]
-                or cds_data.status_code != 200
-            ):
+            if not self.cds_json:
                 raise Http404
-
-            self.cds_json = cds_data.json()["results"][0]
 
             super(CdsWebsitesProspectHandler, self).__init__(**kwargs)
 
@@ -1203,6 +1258,8 @@ class CdsWebsitesProspectHandler(CdsWebsiteBaseHandler):
             )
 
     def as_view(self):
+        if self.unavailable:
+            return service_unavailable()
         if not self.redirect:
             return super(CdsWebsitesProspectHandler, self).as_view()
         if self.redirect_url:
@@ -1337,26 +1394,31 @@ class CdsWebsitesIsodidHandler(CdsWebsiteBaseHandler):
 
 
 class CdsWebsitesRedirectHandler(BaseContentHandler):
+    unavailable = False
+
     def __init__(self, **kwargs):
         super(CdsWebsitesRedirectHandler, self).__init__(**kwargs)
+        self.webpath = None
         webpath_cds = WebPathCdsCod.objects.filter(
             webpath__is_active=True, cds_cod=kwargs["cds_cod"]
         ).first()
         if webpath_cds:
             self.webpath = webpath_cds.webpath
-        else:
-            cds_morph_list = requests.get(
-                f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_MORPH_LIST_API}"
-            ).json()
-            for new_cds in cds_morph_list:
-                if kwargs["cds_cod"] in cds_morph_list[new_cds]:
-                    webpath_cds = get_object_or_404(
-                        WebPathCdsCod, webpath__is_active=True, cds_cod=new_cds
-                    )
-                    self.webpath = webpath_cds.webpath
-                    break
+            return
+        try:
+            new_cds = _get_new_cds_cod(kwargs["cds_cod"])
+        except StorageAPIError:
+            self.unavailable = True
+            return
+        if new_cds:
+            webpath_cds = get_object_or_404(
+                WebPathCdsCod, webpath__is_active=True, cds_cod=new_cds
+            )
+            self.webpath = webpath_cds.webpath
 
     def as_view(self):
+        if self.unavailable:
+            return service_unavailable()
         if not self.webpath:
             raise Http404()
         return redirect(self.webpath.get_site_path())
@@ -1365,42 +1427,22 @@ class CdsWebsitesRedirectHandler(BaseContentHandler):
 class CdsWebsitesRedirectProspectHandler(CdsWebsitesRedirectHandler):
     def __init__(self, **kwargs):
         self.cds_cod = kwargs["cds_cod"]
-        # old study course!
-        cds_expired = requests.get(
-            f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_EXPIRED_API}?page_size=200"
-        ).json()["results"]
-        for ce in cds_expired:
-            if ce["CdsCod"] == self.cds_cod:
+        try:
+            # old study course!
+            if _cds_is_expired(self.cds_cod):
                 raise Http404
 
-        cds_data = requests.get(
-            f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_VIEW_PREFIX_PATH}/?cdscod={self.cds_cod}&academicyear={CDS_WEBSITE_PROSPECT_CURRENT_YEAR}&format=json",
-            timeout=5,
-        )
-
-        if (
-            not cds_data
-            or cds_data.status_code != 200
-            or not cds_data.json()["results"]
-        ):
-            cds_morph_list = requests.get(
-                f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_MORPH_LIST_API}"
-            ).json()
-            for new_cds in cds_morph_list:
-                if self.cds_cod in cds_morph_list[new_cds]:
-                    cds_data = requests.get(
-                        f"{CMS_STORAGE_BASE_API}{CMS_STORAGE_CDS_VIEW_PREFIX_PATH}/?cdscod={new_cds}&academicyear={CDS_WEBSITE_PROSPECT_CURRENT_YEAR}&format=json",
-                        timeout=5,
-                    )
-                    break
-            if (
-                not cds_data
-                or cds_data.status_code != 200
-                or not cds_data.json()["results"]
-            ):
-                raise Http404
-
-        self.cds_json = cds_data.json()["results"][0]
+            self.cds_json = _get_prospect_cds(self.cds_cod)
+            if not self.cds_json:
+                # morphed study course!
+                new_cds = _get_new_cds_cod(self.cds_cod)
+                if new_cds:
+                    self.cds_json = _get_prospect_cds(new_cds)
+        except StorageAPIError:
+            self.unavailable = True
+            return
+        if not self.cds_json:
+            raise Http404
 
         super(CdsWebsitesRedirectHandler, self).__init__(**kwargs)
 
@@ -1412,6 +1454,8 @@ class CdsWebsitesRedirectProspectHandler(CdsWebsitesRedirectHandler):
         )
 
     def as_view(self):
+        if self.unavailable:
+            return service_unavailable()
         if not self.webpath:
             raise Http404()
         root = WebPath.objects.filter(pk=settings.CMS_WEBPATH_PROSPECT_DEFAULT).first()
@@ -1435,6 +1479,8 @@ class CdsWebsitesStudyActivityRedirectHandler(CdsWebsitesRedirectHandler):
         self.activity_id = kwargs["code"]
 
     def as_view(self):
+        if self.unavailable:
+            return service_unavailable()
         if self.webpath:
             return redirect(
                 sanitize_path(
