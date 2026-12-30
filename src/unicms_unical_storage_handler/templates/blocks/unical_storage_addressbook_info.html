@@ -146,16 +146,18 @@
     </div>
     {% endif %}
 </div>
+{% if person_data %}{{ person_data|json_script:"person_data" }}{% endif %}
 <script>
     var {{ id }} = new Vue({
         el: '#{{ id }}',
         data() {
+            {% if person_data %}const api_data = JSON.parse(document.getElementById('person_data').textContent);{% endif %}
             return {
                 allowed_roles: {{ allowed_roles|safe }},
                 allowed_structure_types: {{ allowed_structure_types|safe }},
-                item: {% if person_data %}{{ person_data|safe }}.results{% else %}{}{% endif %},
+                item: {% if person_data %}api_data.results{% else %}{}{% endif %},
                 errors: {},
-                labels: {% if person_data %}{{ person_data|safe }}.labels{% else %}{}{% endif %},
+                labels: {% if person_data %}api_data.labels{% else %}{}{% endif %},
                 url: '{{ url }}?lang={{ LANGUAGE_CODE }}',
                 is_loading: true,
                 loader_source: '{{ url }}',
@@ -185,7 +187,7 @@
             },
             FetchData() {
                 this.is_loading = false
-                document.getElementsByClassName("{{ breadcrumb_last }}")[0].innerHTML = this.item.Name
+                document.getElementsByClassName("{{ breadcrumb_last }}")[0].textContent = this.item.Name
             }
         }
     })

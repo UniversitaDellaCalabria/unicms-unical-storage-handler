@@ -362,6 +362,7 @@
 </div>
 {% endif %}
 
+{% if teacher_data %}{{ teacher_data|json_script:"teacher_data" }}{% endif %}
 <script>
     Vue.use(VueMarkdown);
 
@@ -405,10 +406,11 @@
     var {{ id }} = new Vue({
         el: '#{{ id }}',
         data() {
+            {% if teacher_data %}const api_data = JSON.parse(document.getElementById('teacher_data').textContent);{% endif %}
             return {
-                item: {% if teacher_data %}{{ teacher_data|safe }}.results{% else %}{}{% endif %},
+                item: {% if teacher_data %}api_data.results{% else %}{}{% endif %},
                 errors: {},
-                labels: {% if teacher_data %}{{ teacher_data|safe }}.labels{% else %}{}{% endif %},
+                labels: {% if teacher_data %}api_data.labels{% else %}{}{% endif %},
                 url: '{{ url }}?lang={{ LANGUAGE_CODE }}',
                 is_loading: true,
                 loader_source: '{{ url }}',
@@ -459,7 +461,7 @@
                 {{ id }}_datas.item = this.item;
                 {{ id }}_datas.labels = this.labels;
                 this.is_loading = false
-                document.getElementsByClassName("{{ breadcrumb_last }}")[0].innerHTML = this.item.TeacherFirstName.concat(" ", this.item.TeacherLastName)
+                document.getElementsByClassName("{{ breadcrumb_last }}")[0].textContent = this.item.TeacherFirstName.concat(" ", this.item.TeacherLastName)
             }
         }
     })

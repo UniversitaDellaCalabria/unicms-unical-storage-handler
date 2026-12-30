@@ -1,4 +1,3 @@
-import json
 import logging
 import urllib
 
@@ -497,7 +496,7 @@ class TeacherInfoViewHandler(BaseStorageHandler):
         self.data["page_meta_description"] = (
             f"{teacher_data['results']['TeacherDepartmentName']} - {teacher_data['results']['TeacherSSDCod']} {teacher_data['results']['TeacherSSDDescription']}"
         )
-        self.data["teacher_data"] = json.dumps(teacher_data)
+        self.data["teacher_data"] = teacher_data
         return super().as_view()
 
     @property
@@ -571,7 +570,7 @@ class AddressbookInfoViewHandler(BaseStorageHandler):
         phone = f"{person_data['results']['TelOffice'][0] if person_data['results']['TelOffice'] else ''}"
         data = " - ".join([i for i in [office, email, phone] if i])
         self.data["page_meta_description"] = data
-        self.data["person_data"] = json.dumps(person_data)
+        self.data["person_data"] = person_data
         return super().as_view()
 
     @property
